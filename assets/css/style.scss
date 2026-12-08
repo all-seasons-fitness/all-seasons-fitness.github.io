@@ -1294,6 +1294,7 @@ span.quote {
 }
 
 .holiday-banner .holiday-banner-btn {
+    margin: 0;           // global .btn margin-bottom pushed the button above center
     padding: 10px 26px;
     min-height: 44px;
 }

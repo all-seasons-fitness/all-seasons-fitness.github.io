@@ -1,5 +1,5 @@
 {%- comment -%}
-  TEMPORARY holiday banner (homepage only). Hidden until both gift card links are set in
+  TEMPORARY holiday banner (homepage only; links to the Gift Cards section on the Memberships page). Hidden until both gift card links are set in
   _data/gift_cards.yml, and again after holiday_promo_ends. Expires at build time AND in the
   browser, so it stops even if the site is not rebuilt. To remove early: delete the include
   line in _layouts/default.html.
@@ -14,7 +14,7 @@
 {%- if promo_live -%}
 <section class="holiday-banner" id="holiday-banner" aria-label="Holiday gift cards" data-expires="{{ gc.holiday_promo_ends }}">
   <p class="holiday-banner-text"><strong>Holiday Gift Cards Are Here!</strong> <span>Give the gift of strength and community.</span></p>
-  <a href="#gift-cards" class="btn section-btn holiday-banner-btn">Shop Gift Cards</a>
+  <a href="/memberships.html#gift-cards" class="btn section-btn holiday-banner-btn">Shop Gift Cards</a>
 </section>
 <script>(function(){var b=document.getElementById('holiday-banner');if(b&&Date.now()>=new Date(b.getAttribute('data-expires')).getTime()){b.style.display='none';}})();</script>
 {%- endif -%}

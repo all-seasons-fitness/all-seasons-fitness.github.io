@@ -56,8 +56,6 @@ Every ASF session comes from a full-year training plan, and we're looking at mor
 
 All Seasons Fitness was started by Brittany, a mom of two and a coach with almost 20 years in the fitness industry. When her oldest daughter arrived, she realized very quickly there weren't any options to workout unless you had childcare for your kids. So, she built one. [Meet your coaches →](/coaches.html)
 
-{% include holiday-gift-section.html %}
-
 ---
 
 <div class="mc-signup">
