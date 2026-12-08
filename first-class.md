@@ -33,11 +33,11 @@ No: this is the place you get in shape, not the place you prove you already are.
 
 <img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/squat_with_baby.webp" alt="Mom squatting with dumbbells while baby rides in a front carrier during class" loading="lazy">
 
+Weights are provided. Here's what to bring:
+
 - Comfortable workout clothes and athletic shoes
 - Water and a mat (a yoga mat, towel, or outdoor blanket all work)
 - Snacks, toys, or whatever helps your kids stay comfortable
-
-<small style="color: var(--muted);">Weights are provided.</small>
 
 ---
 
