@@ -1265,3 +1265,92 @@ span.quote {
         float: left !important;
     }
 }
+
+// ---- GIFT CARDS (holiday banner + gift card sections) ----
+// Banner sits under the fixed nav (body already has padding-top for the nav) and above the hero.
+.holiday-banner {
+    background: var(--cream);
+    border-bottom: 3px solid var(--teal);
+    padding: 12px 16px;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px 20px;
+}
+
+.holiday-banner .holiday-banner-text {
+    margin: 0;
+    color: var(--pine);
+    font-size: 1.6rem;
+    line-height: 1.4;
+}
+
+.holiday-banner .holiday-banner-text strong {
+    font-family: 'Signika', sans-serif;
+    font-size: 1.9rem;
+    margin-right: 0.3em;
+}
+
+.holiday-banner .holiday-banner-btn {
+    padding: 10px 26px;
+    min-height: 44px;
+}
+
+@media (max-width: 600px) {
+    .holiday-banner .holiday-banner-text strong {
+        display: block;
+        margin: 0;
+    }
+}
+
+.main-content .gift-promo h2 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.main-content .gift-promo .gift-promo-desc {
+    max-width: 44em;
+    margin: 0 auto;
+    font-size: 1.8rem;
+    line-height: 1.6;
+}
+
+.gift-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+    margin: 1.2em 0;
+}
+
+.gift-option {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    flex: 1 1 220px;
+    max-width: 300px;
+}
+
+.main-content .gift-option .gift-option-title {
+    margin: 0 0 4px;
+    font-size: 2.2rem;
+    color: var(--pine);
+}
+
+.main-content .gift-option .gift-option-price {
+    margin: 0 0 14px;
+    font-family: 'Signika', sans-serif;
+    font-weight: 700;
+    font-size: 3.4rem;
+    line-height: 1.1;
+    color: var(--teal);
+}
+
+.main-content .gift-promo .gift-promo-support {
+    margin: 0.6em 0 0;
+    font-size: 1.6rem;
+    color: var(--pine);
+}

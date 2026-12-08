@@ -94,6 +94,7 @@
     {% include nav.html %}
 
     {% if page.short_name == 'home' %}
+    {% include holiday-banner.html %}
     <header class="page-header" role="banner">
       <h2 class="project-tagline">{{ site.description | default: site.github.project_tagline }}</h2>
       {% if page.hero_sub1 %}

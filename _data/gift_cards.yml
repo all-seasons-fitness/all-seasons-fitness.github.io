@@ -1,0 +1,12 @@
+# Gift card settings. Gift card checkout links come from PushPress.
+#
+# Paste the direct PushPress checkout link for each gift card below.
+# While EITHER link is blank, ALL gift card UI (banner, homepage section,
+# memberships section) is hidden, so a broken button can never go live.
+# Do NOT use the regular class pack links here.
+url_10: ""
+url_20: ""
+
+# The holiday banner and homepage promo stop showing at this moment
+# (Dec 26, 2026, 12:00am Pacific). The permanent Memberships section stays.
+holiday_promo_ends: "2026-12-26T00:00:00-08:00"

@@ -1,0 +1,20 @@
+{%- comment -%}
+  TEMPORARY homepage gift card section. Same visibility/expiry rules as holiday-banner.html.
+  To remove early: delete the include line in index.md.
+{%- endcomment -%}
+{%- assign gc = site.data.gift_cards -%}
+{%- assign promo_live = false -%}
+{%- if gc.url_10 != blank and gc.url_20 != blank -%}
+  {%- assign now_s = 'now' | date: '%s' | plus: 0 -%}
+  {%- assign end_s = gc.holiday_promo_ends | date: '%s' | plus: 0 -%}
+  {%- if now_s < end_s -%}{%- assign promo_live = true -%}{%- endif -%}
+{%- endif -%}
+{%- if promo_live -%}
+<div class="promo-callout gift-promo" id="gift-cards" data-expires="{{ gc.holiday_promo_ends }}">
+  <h2>Give the Gift of Strength</h2>
+  <p class="gift-promo-desc">Give an experience they'll enjoy long after the holidays are over. All Seasons Fitness gift cards are perfect for friends, family or anyone looking for a welcoming fitness community.</p>
+  {% include gift-card-options.html %}
+  <p class="gift-promo-support"><strong>Strength-focused workouts. All fitness levels welcome. Kids always welcome.</strong></p>
+</div>
+<script>(function(){var s=document.getElementById('gift-cards');if(s&&Date.now()>=new Date(s.getAttribute('data-expires')).getTime()){s.style.display='none';}})();</script>
+{%- endif -%}

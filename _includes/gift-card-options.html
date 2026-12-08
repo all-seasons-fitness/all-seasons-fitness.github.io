@@ -1,0 +1,14 @@
+{%- comment -%} Two gift card purchase options. Links come from _data/gift_cards.yml. {%- endcomment -%}
+{%- assign gc = site.data.gift_cards -%}
+<div class="gift-options">
+  <div class="gift-option">
+    <h3 class="gift-option-title">10-Class Gift Card</h3>
+    <p class="gift-option-price">$185</p>
+    <a href="{{ gc.url_10 }}" class="btn section-btn" target="_blank" rel="noopener noreferrer" aria-label="Buy 10-Class Gift Card, $185">Buy 10-Class Gift Card</a>
+  </div>
+  <div class="gift-option">
+    <h3 class="gift-option-title">20-Class Gift Card</h3>
+    <p class="gift-option-price">$320</p>
+    <a href="{{ gc.url_20 }}" class="btn section-btn" target="_blank" rel="noopener noreferrer" aria-label="Buy 20-Class Gift Card, $320">Buy 20-Class Gift Card</a>
+  </div>
+</div>

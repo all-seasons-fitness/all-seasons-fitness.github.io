@@ -54,6 +54,10 @@ description: "New members: first class free, then one week unlimited for $20. Mo
 
 ---
 
+{% include gift-cards-evergreen.html %}
+
+---
+
 <div class="testimonial">
 "I have been working out with Brittany at All Seasons Fitness for over 2.5 years. It is my favorite workout class I have ever done, and even better I get to bring my daughter along and show her all different types of strong women!"
 <cite>Elisse V.</cite>
