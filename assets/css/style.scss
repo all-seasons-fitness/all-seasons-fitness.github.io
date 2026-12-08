@@ -1355,3 +1355,12 @@ span.quote {
     font-size: 1.6rem;
     color: var(--pine);
 }
+
+// ---- MEMBERSHIPS: detail text on phones ----
+// <small> shrinks to 80% of an already-small phone body size (~14px). Match the
+// "New Member Special" callout text (~17.6px) instead. Desktop/tablet already match.
+@media screen and (max-width: 42em) {
+    .page-memberships .main-content small {
+        font-size: 1em;
+    }
+}
