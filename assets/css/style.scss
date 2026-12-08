@@ -267,7 +267,7 @@ body:not(.page-home) .main-content > h1:first-child {
     margin-top: 1.4em;
     margin-bottom: 0.5em;
     text-align: left;
-    font-size: 1.5em;
+    font-size: calc(1.3em + 2pt);   // heading = body text (1.3em) + 2pt
     line-height: 1.2;
 }
 
@@ -276,7 +276,7 @@ body:not(.page-home) .main-content > h1:first-child {
     color: var(--pine);
     margin-top: 1.2em;
     margin-bottom: 0.4em;
-    font-size: 1.2em;
+    font-size: calc(1.3em + 2pt);   // heading = body text (1.3em) + 2pt
 }
 
 // ---- BODY TEXT ----
@@ -938,10 +938,10 @@ span.quote {
     .main-content h2 {
         margin-top: 1.4em;
         margin-bottom: 0.5em;
-        font-size: 2.2em;
+        font-size: calc(2em + 2pt);   // body text is 2em here; headings = body + 2pt
     }
     .main-content h3 {
-        font-size: 1.6em;
+        font-size: calc(2em + 2pt);
     }
     .main-content p, .main-content div, .main-content ul, .main-content ol {
         font-size: 2em;
@@ -976,10 +976,10 @@ span.quote {
     .main-content h2 {
         margin-top: 1.4em;
         margin-bottom: 0.5em;
-        font-size: 2em;
+        font-size: calc(2em + 2pt);   // body text is 2em here; headings = body + 2pt
     }
     .main-content h3 {
-        font-size: 1.5em;
+        font-size: calc(2em + 2pt);
     }
     .main-content p, .main-content div, .main-content ul, .main-content ol {
         font-size: 2em;
@@ -1016,10 +1016,10 @@ span.quote {
     .main-content h2 {
         margin-top: 1.4em;
         margin-bottom: 0.5em;
-        font-size: 1.5em;
+        font-size: calc(1.6em + 2pt);   // body text is 1.6em here; headings = body + 2pt
     }
     .main-content h3 {
-        font-size: 1.4em;
+        font-size: calc(1.6em + 2pt);
     }
     .main-content p, .main-content div, .main-content ul, .main-content ol {
         font-size: 1.6em;
