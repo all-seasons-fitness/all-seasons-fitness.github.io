@@ -1364,3 +1364,19 @@ span.quote {
         font-size: 1em;
     }
 }
+
+// ---- HOLIDAY BANNER: clear the fixed nav ----
+// body padding-top only reserves 76px (<=1100px, compact nav is 80px tall) or 108px (>=1101px,
+// full two-row nav is 169px tall), so the nav overhangs the first pixels of the page.
+// The hero has its own top padding for this; the banner needs the offset as a margin.
+@media screen and (min-width: 768px) {
+    .holiday-banner {
+        margin-top: 4px;
+    }
+}
+
+@media screen and (min-width: 1101px) {
+    .holiday-banner {
+        margin-top: 61px;
+    }
+}
