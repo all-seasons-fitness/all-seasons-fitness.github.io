@@ -14,7 +14,8 @@ permissions:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest moved to 26.04, which has no Ruby 3.4.1 build (setup-ruby fails).
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
 
@@ -97,7 +98,7 @@ jobs:
   # Ruby build, so a slow browser install cannot delay the checks that gate the
   # merge.
   visual:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     if: github.event_name == 'pull_request'
     # Reported, never blocking. A real design change legitimately moves pixels;
     # this produces images to look at, not a verdict.
