@@ -5,7 +5,7 @@ permalink: /faq.html
 layout: default
 html_title: "FAQ | All Seasons Fitness, Edmonds & Mountlake Terrace"
 description: "Common questions about All Seasons Fitness in Edmonds and Mountlake Terrace: class info, kids policy, modifications, costs and more."
-image: /assets/images/class_age_diversity.webp
+image: /assets/images/all-ages-group-class-all-seasons-fitness.webp
 ---
 
 <p class="faq-jump"><a href="#getting-started">Getting Started</a> &middot; <a href="#class-details">Class Details</a> &middot; <a href="#family-friendly">Family-Friendly</a> &middot; <a href="#gear-costs">Gear &amp; Costs</a></p>
@@ -17,7 +17,7 @@ image: /assets/images/class_age_diversity.webp
 
 Yes, absolutely. Every class is designed with options for all fitness levels, from brand-new beginners to experienced athletes. You'll always be encouraged to move at your own pace, and this is a crew of people who will meet you right where you are. Every movement can be adjusted for injuries, sore spots, or just an off day.
 
-<img class="img-responsive asf-img asf-img-small pull-left" src="assets/images/class_age_diversity.webp" alt="Class members of various ages working out together" width="800" height="455" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-left" src="assets/images/all-ages-group-class-all-seasons-fitness.webp" alt="Class members of various ages working out together" width="800" height="455" loading="lazy">
 
 **Am I too old or too young?**
 
@@ -25,7 +25,7 @@ Our community ranges from late 20s to early 70s, with a mix of fitness levels an
 
 <div class="testimonial">"As I'm aging I'm concerned about strength and balance. I started with one day a week and have recently upped it to two. I've noticed great improvements in strength and flexibility. The best part? I can put on my shoes while standing, something I couldn't do in October." <cite>Ann J.</cite></div>
 
-<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/dads.webp" alt="Two dads working out with dumbbells at an outdoor class" width="800" height="531" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/dads-working-out-with-kids.webp" alt="Two dads working out with dumbbells at an outdoor class" width="800" height="531" loading="lazy">
 
 **Is this class only for women?**
 
@@ -56,7 +56,7 @@ Each class runs about 60 minutes, including warm-up, strength work, conditioning
 
 Classes typically have 6 to 15 people, with an average of around 8. It's small enough that your coach knows your name, your history, and what you're working toward.
 
-<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/group_indoor.webp" alt="Indoor class working out on mats at the Masonic Center in Downtown Edmonds" width="800" height="600" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/group-strength-class-indoors.webp" alt="Indoor class working out on mats at the Masonic Center in Downtown Edmonds" width="800" height="600" loading="lazy">
 
 **Where are classes held?**
 
@@ -73,7 +73,7 @@ Class moves indoors! Outdoor season doesn't mean weather roulette: if the rain s
 
 **Can I bring my kids?**
 
-<img class="img-responsive asf-img asf-img-small pull-left" src="assets/images/kids_handstands.webp" alt="Two kids doing handstands against the wall during class" width="800" height="1026" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-left" src="assets/images/kids-doing-handstands-during-class.webp" alt="Two kids doing handstands against the wall during class" width="800" height="1026" loading="lazy">
 
 Yes! All Seasons Fitness is family-friendly, and while kids aren't part of the workout, they are always welcome to tag along while you move.
 
@@ -85,7 +85,7 @@ Most kids at class are somewhere between babyhood and about 8 years old, but all
 
 It depends on your kiddo! Some kids will roam around looking for new toys and kids to play with and others will never want to leave your side. For some of you, the goal is just getting out of the house and getting some movement in. Even if it's not perfect. If you're a mom and need to nurse or step aside for a moment that's totally okay too!
 
-<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/baby_playing_mom_workout.webp" alt="Baby playing with toys in the foreground while mom works out during class" width="800" height="1004" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/mom-working-out-baby-playing-nearby.webp" alt="Baby playing with toys in the foreground while mom works out during class" width="800" height="1004" loading="lazy">
 
 **Is this childcare?**
 
@@ -103,7 +103,7 @@ No, kids come along and hang out while you train, but they stay with you during 
 ## Gear & Costs
 {: #gear-costs}
 
-<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/outdoor_with_kids.webp" alt="Mom holding baby while another member exercises at outdoor class" width="800" height="600" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/outdoor-class-with-kids.webp" alt="Mom holding baby while another member exercises at outdoor class" width="800" height="600" loading="lazy">
 
 **What should I bring?**
 

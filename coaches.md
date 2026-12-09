@@ -6,11 +6,11 @@ permalink: /coaches.html
 layout: default
 html_title: "Meet the Coaches | All Seasons Fitness, Edmonds WA"
 description: "Meet Brittany and Kristina, the coaches at All Seasons Fitness in Edmonds and Mountlake Terrace, WA. Real-life perspective and energy in every class."
-image: /assets/images/coaches_community.webp
+image: /assets/images/coaches-and-members-community-photo.webp
 ---
 
 <figure class="coach-photo">
-<img class="img-responsive asf-img" src="assets/images/coaches_brittany_kristina.webp" alt="Coaches Brittany and Kristina smiling in All Seasons Fitness tank tops at an outdoor class" width="1000" height="928" loading="lazy">
+<img class="img-responsive asf-img" src="assets/images/coaches-brittany-and-kristina.webp" alt="Coaches Brittany and Kristina smiling in All Seasons Fitness tank tops at an outdoor class" width="1000" height="928" loading="lazy">
 <figcaption>Brittany (left) and Kristina (right)</figcaption>
 </figure>
 
