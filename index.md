@@ -13,7 +13,7 @@ hero_sub2: "Your first class is free."
 
 Coaches who know your name, prices that won't break the bank, and a community that truly shows up for each other.
 
-<img class="img-responsive asf-img" src="assets/images/plank_lineup.webp" alt="Class members holding a plank line outdoors with kids nearby" width="1200" height="900" loading="lazy">
+<img class="img-responsive asf-img" src="assets/images/plank_lineup.webp" alt="Class members holding a plank line outdoors with kids nearby" width="1000" height="750" loading="lazy">
 
 <div style="text-align: center; margin: 1.5em 0;">
 <a href="https://allseasonsfitness.pushpress.com/landing/plans/plan_d52a452e820d40/login" class="btn section-btn" target="_blank" rel="noopener noreferrer">Book Your Free Class</a>
@@ -33,13 +33,13 @@ You'll find coaching that meets you where you are and a community that genuinely
 
 ## The Workouts
 
-<img class="img-responsive asf-img" src="assets/images/outdoor_class_dumbbells.webp" alt="Coach Brittany demonstrates the hinge position while coaching a member through dumbbell rows at an outdoor class" width="1200" height="900" loading="lazy">
+<img class="img-responsive asf-img" src="assets/images/outdoor_class_dumbbells.webp" alt="Coach Brittany demonstrates the hinge position while coaching a member through dumbbell rows at an outdoor class" width="1000" height="750" loading="lazy">
 
 **Programmed for the year. Each workout has its purpose.**
 
 Every ASF session comes from a full-year training plan, and we're looking at more than just a random leg day and arm day. We train strength, power, agility, balance, mobility, single-leg work, rotation, everything a body needs to do. It's programmed on purpose across every plane you move in, and sequenced so it builds week to week. Movements never repeat two classes in a row, and every month is stress-tested before it hits the floor.
 
-- **Heavy when it should be. Movements are never repeated two days in a row.** The program is balanced against real attendance patterns, so your hardest sessions land when you're fresh enough to gain something from them. You'll work every class. You'll never dread the next one.
+- **Heavy when it should be.** The program is balanced against real attendance patterns, so your hardest sessions land when you're fresh enough to gain something from them. You'll work every class. You'll never dread the next one.
 - **One hour, zero filler.** A warm-up built for that day's lifts, 32–40 minutes of real work, and a cool-down that targets exactly what you loaded. In and out in 60.
 - **Scaled for whoever shows up.** Every session is written with modification paths already built in, before it's ever coached. Coming back from an injury, brand new to lifting, pregnant or postpartum, or chasing a heavier dumbbell than last month: your coach already knows your version of today's workout and will help you through it.
 - **Dumbbells, bands, and smart programming.** That's it. That's the whole equipment list. The challenge comes from design (tempo, volume, density), not from more stuff.
@@ -59,6 +59,16 @@ All Seasons Fitness was started by Brittany, a mom of two and a coach with almos
 
 ---
 
+---
+
+## Ready to try a class?
+
+Your first class is free, kids are welcome at no charge, and memberships start at $62/month.
+
+<div style="text-align: center; margin: 1.5em 0;">
+<a href="https://allseasonsfitness.pushpress.com/landing/plans/plan_d52a452e820d40/login" class="btn section-btn" target="_blank" rel="noopener noreferrer">Book Your Free Class</a>
+</div>
+
 <div class="mc-signup">
 <h2>Stay in the Loop</h2>
 <p class="mc-signup-desc">Get our monthly updates, schedule changes, and event invites.<br>No spam, ever.</p>
@@ -75,13 +85,3 @@ All Seasons Fitness was started by Brittany, a mom of two and a coach with almos
 </form>
 </div>
 <script>/* mc-validate (~140 KB, bundles its own jQuery) loads only once someone touches the form; until then the form posts normally. */(function(){var f=document.getElementById('mc-embedded-subscribe-form'),started=false;function load(){if(started)return;started=true;var s=document.createElement('script');s.src='https://s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js';s.onload=function(){(function($){window.fnames=new Array();window.ftypes=new Array();fnames[0]='EMAIL';ftypes[0]='email';fnames[1]='FNAME';ftypes[1]='text';}(jQuery));window.$mcj=jQuery.noConflict(true);};document.head.appendChild(s);}f.addEventListener('focusin',load);f.addEventListener('pointerenter',load);})();</script>
-
----
-
-## Ready to try a class?
-
-Your first class is free, kids are welcome at no charge, and memberships start at $62/month.
-
-<div style="text-align: center; margin: 1.5em 0;">
-<a href="https://allseasonsfitness.pushpress.com/landing/plans/plan_d52a452e820d40/login" class="btn section-btn" target="_blank" rel="noopener noreferrer">Book Your Free Class</a>
-</div>

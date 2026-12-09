@@ -13,7 +13,7 @@ image: /assets/images/dumbbells_overhead.webp
 
 <p style="text-align: center; font-size: 1.6em; margin: 0.5em 0 1.5em;">★★★★★&ensp;<strong>Rated 5.0 on Google</strong> across 30+ reviews</p>
 
-<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/dumbbells_overhead.webp" alt="Members pressing dumbbells overhead together at an outdoor class" width="1200" height="812" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/dumbbells_overhead.webp" alt="Members pressing dumbbells overhead together at an outdoor class" width="800" height="541" loading="lazy">
 
 <div class="testimonial">
 "All Seasons Fitness embraces real life. Being able to bring your kids along to the workout is such a gift, it removes one of the biggest barriers to self-care for me and creates a welcoming, judgment-free space."
@@ -30,7 +30,7 @@ image: /assets/images/dumbbells_overhead.webp
 <cite>Funke W.</cite>
 </div>
 
-<img class="img-responsive asf-img asf-img-small pull-left" src="assets/images/plank_with_kid.webp" alt="Member holding a plank with her kid climbing on her back during class" width="1600" height="1200" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-left" src="assets/images/plank_with_kid.webp" alt="Member holding a plank with her kid climbing on her back during class" width="800" height="600" loading="lazy">
 
 <div class="testimonial">
 "All Seasons Fitness has been a lifesaver and a life CHANGER. I absolutely love this bootcamp! It's one of the few places where I can bring my children to class, which has made staying active so much more doable. The community is incredibly kind, inclusive, and genuinely supportive. Coaches Brittany and Kristina create a positive atmosphere, guiding every workout and making sure form is correct. They celebrate the wins with you like moving up to heavier weights! The workouts are great for all fitness levels, and they've been especially wonderful for me as a postpartum mom. I always feel safe and encouraged."
@@ -39,7 +39,7 @@ image: /assets/images/dumbbells_overhead.webp
 
 ---
 
-<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/mom_toddler_class.webp" alt="Mom pausing workout to interact with toddler while other members smile" width="1189" height="1541" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/mom_toddler_class.webp" alt="Mom pausing workout to interact with toddler while other members smile" width="800" height="1037" loading="lazy">
 
 <div class="testimonial">
 "Brittany is the best. She brings the most positive and encouraging energy into our workouts and really meets people where they're at. I've been going to her classes for the last 2 years, and I love the workouts AND the community she has worked to build. It feels like we're all in it together, which is a great feeling. It's also AMAZING having a class that allows children. I like that I don't have to pay extra for childcare while working out, my kiddo and I get to hang out while I work out, and he sees me focusing on being strong for myself and my family, and modeling the importance of exercise. I don't know of anything else like this, and I'm so grateful to Brittany for creating this community."
@@ -51,7 +51,7 @@ image: /assets/images/dumbbells_overhead.webp
 <cite>Elizabeth M.</cite>
 </div>
 
-<img class="img-responsive asf-img asf-img-small pull-left" src="assets/images/mom_baby_tummytime.webp" alt="Mom and baby doing tummy time together during class" width="1206" height="1542" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-left" src="assets/images/mom_baby_tummytime.webp" alt="Mom and baby doing tummy time together during class" width="800" height="1023" loading="lazy">
 
 <div class="testimonial">
 "I have been working out with Brittany at All Seasons Fitness for over 2.5 years. It is my favorite workout class I have ever done, and even better I get to bring my daughter along and show her all different types of strong women! I love going to class and feeling strong, I love the variety and I love that you can go to Brittany with any issue you are having and she will work with you and offer modifications or alternatives. It's not just a workout class though, she has created a community. We have made connections with each other outside of class and enjoy trying new activities together both with and without our children."

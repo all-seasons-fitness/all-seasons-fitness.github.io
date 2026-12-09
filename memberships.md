@@ -40,7 +40,7 @@ image: /assets/images/outdoor_class_dumbbells.webp
 
 ## Class Packs & Drop-Ins
 
-<img class="img-responsive asf-img asf-img-small pull-left" src="assets/images/dad_lifting_kid.webp" alt="Dad lifting child overhead while mom works out with dumbbells" width="1194" height="2048" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-left" src="assets/images/dad_lifting_kid.webp" alt="Dad lifting child overhead while mom works out with dumbbells" width="800" height="1372" loading="lazy">
 
 **10-Class Pack: $185** <small style="color: var(--muted);">($18.50 per class)</small>
 <small style="color: var(--muted); display: block; margin-top: 0.2em;">Great for new members who want flexibility before committing to a membership. Expires in 6 months.</small>
@@ -66,5 +66,5 @@ image: /assets/images/outdoor_class_dumbbells.webp
 
 <div style="text-align: center; margin: 2em 0;">
 <a href="https://allseasonsfitness.pushpress.com/landing/plans/plan_d52a452e820d40/login" class="btn section-btn" target="_blank" rel="noopener noreferrer">Book Your Free Class</a>
-<p class="fine-print" style="margin: 1em 0 0; color: var(--muted);">Have questions about which plan is right for you? <a href="mailto:Brittany@all-seasons-fitness.com">Email Brittany</a>.</p>
+<p class="fine-print" style="margin: 1em 0 0; color: var(--muted);">New here? See <a href="/first-class.html">what your first class looks like</a>. Questions about which plan is right for you? <a href="mailto:Brittany@all-seasons-fitness.com">Email Brittany</a>.</p>
 </div>

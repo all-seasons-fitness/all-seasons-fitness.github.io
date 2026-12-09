@@ -7,10 +7,10 @@
 permalink: /index.css
 ---
 
-// Hero gradient stops (kept exactly): #136988 teal → #15905F green
-// --pine darkens #15905F slightly to achieve AA contrast on solid UI elements
+// Hero gradient stops (kept exactly): #136988 teal → #12805A green
+// --pine darkens #12805A slightly to achieve AA contrast on solid UI elements
 $header-bg-color: #136988;
-$header-bg-color-secondary: #15905F;
+$header-bg-color-secondary: #12805A;
 $header-heading-color: #fff;
 $body-link-color: #136988;        // teal
 $body-text-color: #2b2f2e;        // charcoal
@@ -21,14 +21,14 @@ $section-headings-color: #1e4736; // pine
 // Google Fonts: loaded via <link> in _layouts/default.html (an @import here chains CSS → CSS → font)
 
 // ---- PALETTE ----
-// Derived from the hero gradient (#136988 teal → #15905F green)
+// Derived from the hero gradient (#136988 teal → #12805A green)
 :root {
     --pine:         #1e4736;  // deep forest green; white on it = 10.8:1 AAA ✓
     --teal:         #136988;  // blue-green; white on it = 6.2:1 AA ✓
     --cream:        #edf6f9;  // light teal tint — brand-aligned card/stripe background
     --charcoal:     #2b2f2e;  // soft near-black body text
     --muted:        #4f5f66;  // slate small print; 6.6:1 on white, 5.0:1 on gradient bottom #d8e2e7
-    --asf-gradient: linear-gradient(to right, #136988, #15905F);
+    --asf-gradient: linear-gradient(to right, #136988, #12805A);
 }
 
 // ---- SCROLL OFFSET for fixed nav ----
@@ -105,7 +105,7 @@ a:hover {
 // ---- HERO (homepage only) ----
 header.page-header {
     background-color: #136988;
-    background-image: linear-gradient(to right, #136988, #15905F);
+    background-image: linear-gradient(to right, #136988, #12805A);
     padding: 3.5rem 2rem 3rem;
     display: flex;
     flex-direction: column;
@@ -141,7 +141,7 @@ h1.project-tagline {
     font-family: 'Open Sans', sans-serif;
     font-weight: 400;
     font-size: 0.95em;
-    color: rgba(255, 255, 255, 0.82);
+    color: #ffffff;
     margin: 0 auto 1.8em;
     max-width: 80%;
 }
@@ -451,7 +451,7 @@ ul.nav.navbar-nav.navbar-right li a:hover {
 
 nav.navbar.navbar-default.navbar-fixed-top {
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
-    background-image: linear-gradient(to right, #136988, #15905F) !important;
+    background-image: linear-gradient(to right, #136988, #12805A) !important;
     background-color: #136988 !important;
 }
 
@@ -1397,3 +1397,21 @@ span.quote {
         font-size: 1.6rem;
     }
 }
+
+/* Phone-only sticky booking bar */
+.mobile-cta-bar { display: none; }
+@media (max-width: 600px) {
+  .mobile-cta-bar {
+    display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 900;
+    gap: 8px; padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    background: #fff; box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.15);
+  }
+  .mobile-cta-bar a {
+    flex: 1; text-align: center; padding: 12px 8px; border-radius: 6px;
+    font-family: 'Signika', sans-serif; font-weight: 600; font-size: 18px; text-decoration: none;
+  }
+  .mobile-cta-book { background: #12805A; color: #fff; }
+  .mobile-cta-text { background: #fff; color: #136988; border: 2px solid #136988; }
+  body { padding-bottom: 70px; }
+}
+.faq-jump { font-family: 'Signika', sans-serif; margin: 0 0 1.5em; }
