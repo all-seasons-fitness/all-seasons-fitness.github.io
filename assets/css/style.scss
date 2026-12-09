@@ -1421,27 +1421,16 @@ span.quote {
 .faq-jump a { color: #127471; font-weight: 600; }
 .faq-jump a:hover { color: #1e4736; }
 
-/* ---- Pricing cards ---- */
-.price-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 1.2em 0; }
-.price-card {
-    background: #fff; border: 1px solid rgba(30, 71, 54, 0.18); border-top: 5px solid #12805A;
-    border-radius: 10px; padding: 1.1em 1.1em 1.2em; text-align: center;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+/* ---- Pricing cards ----
+   .main-content p/div are 1.3em each (compounds when nested), so every size here is explicit px. */
+.main-content .price-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 1.2em 0; font-size: 16px; }
+.main-content .price-card {
+    font-size: 16px; background: #fff; border: 1px solid rgba(30, 71, 54, 0.18); border-top: 5px solid #12805A;
+    border-radius: 10px; padding: 18px 16px 20px; text-align: center; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
 }
-.main-content .price-card .price-name { margin: 0.1em 0 0.2em; font-size: 1.1em; color: var(--pine); }
-.main-content .price-card p { margin: 0; }
-.main-content .price-card .price-amount { font-family: 'Signika', sans-serif; font-size: 1.9em; font-weight: 700; color: var(--pine); line-height: 1.1; }
-.main-content .price-card .price-per { display: block; font-size: 0.78em; color: var(--muted); margin-bottom: 0.7em; }
-.main-content .price-card .price-desc { font-size: 0.78em; line-height: 1.45; }
-@media (max-width: 1000px) { .price-grid { grid-template-columns: 1fr; max-width: 460px; margin-left: auto; margin-right: auto; } }
-
-/* ---- Testimonial cards (restyle) ---- */
-.main-content .testimonial {
-    position: relative; background: #fff; border: 1px solid rgba(30, 71, 54, 0.14);
-    border-left: 5px solid #12805A; border-radius: 10px;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07); padding: 1.3em 1.6em 1.1em 3.2em;
-}
-.main-content .testimonial::before {
-    content: "\201C"; position: absolute; left: 0.25em; top: -0.05em;
-    font-family: Georgia, serif; font-style: normal; font-size: 3.2em; line-height: 1; color: #12805A; opacity: 0.45;
-}
+.main-content .price-card .price-name { margin: 0 0 4px; font-size: 22px; color: var(--pine); }
+.main-content .price-card p { margin: 0; font-size: 16px; }
+.main-content .price-card .price-amount { font-family: 'Signika', sans-serif; font-size: 40px; font-weight: 700; color: var(--pine); line-height: 1.1; }
+.main-content .price-card .price-per { display: block; font-size: 16px; color: var(--muted); margin-bottom: 10px; }
+.main-content .price-card .price-desc { font-size: 17px; line-height: 1.45; }
+@media (max-width: 1000px) { .main-content .price-grid { grid-template-columns: 1fr; max-width: 460px; margin-left: auto; margin-right: auto; } }
