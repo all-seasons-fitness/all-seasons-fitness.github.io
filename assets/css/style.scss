@@ -1413,6 +1413,7 @@ span.quote {
     border-radius: 12px;
     box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
     padding: 20px;
+    font-size: 1.6rem;
     display: flex;
     flex-direction: column;
 }
@@ -1433,8 +1434,8 @@ span.quote {
 }
 
 .main-content .gift-option .gift-option-note {
-    margin: -4px 0 10px;
-    font-size: 1em;
+    margin: -4px 0 12px;
+    font-size: 1.6rem;
     line-height: 1.4;
     font-style: italic;
 }
