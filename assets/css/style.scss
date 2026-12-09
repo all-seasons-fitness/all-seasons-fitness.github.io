@@ -106,7 +106,7 @@ a:hover {
 header.page-header {
     background-color: #136988;
     background-image: linear-gradient(to right, #136988, #15905F);
-    padding: 3.5rem 2rem 3rem;
+    padding: 3.5rem 2rem 4.5rem;  // extra bottom room so the ridge curve sits below the button
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -161,7 +161,7 @@ h1.project-tagline,
     bottom: 0;
     left: 0;
     right: 0;
-    height: 180px;
+    height: 56px;
     pointer-events: none;
     z-index: 0;
     overflow: hidden;
@@ -1137,7 +1137,7 @@ span.quote {
     }
     // Shorter ridgeline on mobile
     .hero-ridge {
-        height: 100px;
+        height: 44px;
     }
     .hero-ridge-img {
         width: 90%;
