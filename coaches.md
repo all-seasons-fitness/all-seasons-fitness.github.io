@@ -28,8 +28,6 @@ Thank you for being here!
 
 ## Kristina, Coach
 
-<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/coach-kristina-coaching-dumbbell-press.webp" alt="Coach Kristina smiling while spotting a member's dumbbell chest press, with kids playing in the background" width="768" height="1024" loading="lazy">
-
 Hey! I'm Kristina Taiwo, born and raised in the Pacific Northwest and a lifelong athlete. I competed in track and field at the University of Washington, where I earned All-American honors and a Pac-12 title. That experience taught me a lot about what it takes to perform, but it's coaching and community that have kept me in this field ever since.
 
 I've spent the last eight years coaching youth and collegiate athletes, with a focus on strength, speed, and movement. I care deeply about helping people find confidence in their bodies and discover what they're capable of, whether they're competing or just trying to carve out an hour for themselves.
