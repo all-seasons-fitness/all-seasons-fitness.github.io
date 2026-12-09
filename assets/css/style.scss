@@ -855,6 +855,7 @@ span.quote {
     justify-content: center;
     gap: 1.5em;
     margin: 1.8em 0 0.5em;
+    font-size: 1em;
 }
 
 .main-content .kids-feature img.asf-img {
@@ -868,18 +869,21 @@ span.quote {
 .main-content .kids-feature .kids-feature-text {
     max-width: 22em;
     color: var(--charcoal);
+    font-size: 1.7rem;
+    line-height: 1.4;
 }
 
 .main-content .kids-feature .kids-feature-text strong {
     display: block;
     font-family: "Signika", sans-serif;
-    font-size: 1.25em;
+    font-size: 2rem;
     color: var(--pine);
     margin-bottom: 0.3em;
 }
 
 .main-content .kids-feature .kids-feature-text p {
     margin: 0;
+    font-size: 1.7rem;
 }
 
 @media screen and (max-width: 42em) {
