@@ -848,6 +848,71 @@ span.quote {
     font-size: 1em;
 }
 
+// ---- MEMBERSHIPS KIDS FEATURE (photo beside the always-free-kids message) ----
+.main-content .kids-feature {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5em;
+    margin: 1.8em 0 0.5em;
+    font-size: 1em;
+}
+
+.main-content .kids-feature img.asf-img {
+    flex: 0 0 auto;
+    width: 150px;
+    max-width: 150px;
+    height: auto;
+    margin: 0;
+}
+
+.main-content .kids-feature .kids-feature-text {
+    max-width: 22em;
+    color: var(--charcoal);
+    font-size: 1.7rem;
+    line-height: 1.4;
+}
+
+.main-content .kids-feature .kids-feature-text strong {
+    display: block;
+    font-family: "Signika", sans-serif;
+    font-size: 2rem;
+    color: var(--pine);
+    margin-bottom: 0.3em;
+}
+
+.main-content .kids-feature .kids-feature-text p {
+    margin: 0;
+    font-size: 1.7rem;
+}
+
+@media screen and (max-width: 42em) {
+    .main-content .kids-feature {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+// ---- MEMBERSHIPS DISCOUNT CALLOUT ----
+.main-content .discount-callout {
+    background: var(--asf-gradient);
+    color: #fff;
+    border-radius: 12px;
+    padding: 1.2em 1.6em;
+    margin: 1.5em 0 0.5em;
+    text-align: center;
+    font-size: 1em;
+}
+
+.main-content .discount-callout p {
+    color: #fff;
+    margin: 0;
+}
+
+.main-content .discount-callout p {
+    font-size: 1.7rem;
+}
+
 // ---- MAILCHIMP SIGNUP FORM ----
 .mc-signup {
     background: var(--cream);
@@ -1295,7 +1360,7 @@ span.quote {
 
 .holiday-banner .holiday-banner-text strong {
     font-family: 'Signika', sans-serif;
-    font-size: 1.9rem;
+    font-size: 2.4rem;
     margin-right: 0.3em;
 }
 
@@ -1329,7 +1394,7 @@ span.quote {
     flex-wrap: wrap;
     gap: 16px;
     justify-content: center;
-    margin: 1.2em 0;
+    margin: 0.6em 0 0.8em;
 }
 
 .gift-option {
@@ -1348,7 +1413,7 @@ span.quote {
 }
 
 .main-content .gift-option .gift-option-price {
-    margin: 0 0 14px;
+    margin: 0 0 8px;
     font-family: 'Signika', sans-serif;
     font-weight: 700;
     font-size: 3.4rem;
@@ -1356,10 +1421,9 @@ span.quote {
     color: var(--teal);
 }
 
-.main-content .gift-promo .gift-promo-support {
-    margin: 0.6em 0 0;
-    font-size: 1em;
-    color: var(--pine);
+.main-content .gift-option .btn {
+    display: table;
+    margin: 0 auto;
 }
 
 // ---- SMALL PRINT on phones ----
