@@ -106,7 +106,7 @@ a:hover {
 header.page-header {
     background-color: #136988;
     background-image: linear-gradient(to right, #136988, #15905F);
-    padding: 3.5rem 2rem 4.5rem;  // extra bottom room so the ridge curve sits below the button
+    padding: 3.5rem 2rem 3rem;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -154,28 +154,35 @@ h1.project-tagline,
     z-index: 1;
 }
 
-// ---- HERO RIDGELINE ----
-// Mountain silhouette at 9% white opacity along the hero's bottom edge
+// ---- HERO SWOOP ----
+// A large faint circle hangs from the top edge of the hero (and page bands):
+// its top is hidden under the banner/nav, and the bottom curves down in the center.
 .hero-ridge {
     position: absolute;
-    bottom: 0;
+    top: 0;
     left: 0;
     right: 0;
-    height: 56px;
+    height: 72px;
     pointer-events: none;
     z-index: 0;
     overflow: hidden;
 }
 
-.hero-ridge-img {
+.hero-ridge::before {
+    content: "";
     position: absolute;
-    bottom: -20px;
-    right: 0;
-    width: 72%;
-    max-width: 580px;
-    height: auto;
-    filter: brightness(0) invert(1);
+    left: -10%;
+    width: 120%;
+    top: -72px;
+    height: 144px;
+    border-radius: 50%;
+    background: #fff;
     opacity: 0.09;
+}
+
+// The badge SVG is no longer drawn as the decoration
+.hero-ridge-img {
+    display: none;
 }
 
 // Hero CTA: white pill on gradient — inverted so it pops against the colored background
@@ -225,8 +232,8 @@ header.page-header .btn.section-btn:focus {
     text-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
 }
 
-// Subtle mountain silhouette in the page band (same treatment as hero)
-.page-band .hero-ridge-img {
+// Same swoop in the page band, a touch fainter
+.page-band .hero-ridge::before {
     opacity: 0.07;
 }
 
@@ -1135,13 +1142,15 @@ span.quote {
         mask-size: 320vw auto;
         height: 600px;
     }
-    // Shorter ridgeline on mobile
+    // Shallower swoop on mobile
     .hero-ridge {
-        height: 44px;
+        height: 56px;
     }
-    .hero-ridge-img {
-        width: 90%;
-        max-width: none;
+    .hero-ridge::before {
+        top: -56px;
+        height: 112px;
+        left: -25%;
+        width: 150%;
     }
     .footer-ridge {
         height: 60px;
