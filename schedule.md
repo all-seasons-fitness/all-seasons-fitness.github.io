@@ -6,12 +6,12 @@ permalink: /schedule.html
 layout: default
 html_title: "Class Schedule | All Seasons Fitness, Edmonds WA"
 description: "Weekly class schedule for All Seasons Fitness in Edmonds and Mountlake Terrace, WA. Morning and evening classes five days a week."
-image: /assets/images/coaches_community.webp
+image: /assets/images/coaches-and-members-community-photo.webp
 ---
 
-<img class="img-responsive asf-img" src="assets/images/coaches_community.webp" alt="Coaches Brittany and Kristina with the full All Seasons Fitness community" width="1200" height="900" loading="lazy">
+<img class="img-responsive asf-img" src="assets/images/coaches-and-members-community-photo.webp" alt="Coaches Brittany and Kristina with the full All Seasons Fitness community" width="1000" height="750" loading="lazy">
 
-<div class="location-callout">Indoors at the Masonic Center (510 Dayton Street) in Downtown Edmonds, moving outdoors to Mountlake Terrace every summer. Exact directions are included when you book your class.</div>
+<div class="location-callout">Indoors at the Masonic Center (510 Dayton Street) in Downtown Edmonds, moving outdoors to Mountlake Terrace every summer. Exact directions are included when you book your class. <a href="https://www.google.com/maps/dir/?api=1&destination=510+Dayton+St+Edmonds+WA+98020" target="_blank" rel="noopener noreferrer">Directions to the Masonic Center</a>.</div>
 
 | Monday | 10am · Brittany <br/> 5:30pm · Kristina |
 | Wednesday | 10am · Kristina <br/> 5:30pm · Brittany |

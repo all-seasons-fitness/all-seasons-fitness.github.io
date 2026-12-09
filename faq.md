@@ -5,16 +5,19 @@ permalink: /faq.html
 layout: default
 html_title: "FAQ | All Seasons Fitness, Edmonds & Mountlake Terrace"
 description: "Common questions about All Seasons Fitness in Edmonds and Mountlake Terrace: class info, kids policy, modifications, costs and more."
-image: /assets/images/class_age_diversity.webp
+image: /assets/images/all-ages-group-class-all-seasons-fitness.webp
 ---
 
+<p class="faq-jump"><a href="#getting-started">Getting Started</a> &middot; <a href="#class-details">Class Details</a> &middot; <a href="#family-friendly">Family-Friendly</a> &middot; <a href="#gear-costs">Gear &amp; Costs</a></p>
+
 ## Getting Started
+{: #getting-started}
 
 **I haven't worked out in forever, will this class be okay for me?**
 
 Yes, absolutely. Every class is designed with options for all fitness levels, from brand-new beginners to experienced athletes. You'll always be encouraged to move at your own pace, and this is a crew of people who will meet you right where you are. Every movement can be adjusted for injuries, sore spots, or just an off day.
 
-<img class="img-responsive asf-img asf-img-small pull-left" src="assets/images/class_age_diversity.webp" alt="Class members of various ages working out together" width="1151" height="654" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-left" src="assets/images/all-ages-group-class-all-seasons-fitness.webp" alt="Class members of various ages working out together" width="800" height="455" loading="lazy">
 
 **Am I too old or too young?**
 
@@ -22,7 +25,7 @@ Our community ranges from late 20s to early 70s, with a mix of fitness levels an
 
 <div class="testimonial">"As I'm aging I'm concerned about strength and balance. I started with one day a week and have recently upped it to two. I've noticed great improvements in strength and flexibility. The best part? I can put on my shoes while standing, something I couldn't do in October." <cite>Ann J.</cite></div>
 
-<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/dads.webp" alt="Two dads working out with dumbbells at an outdoor class" width="1600" height="1062" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/dads-working-out-with-kids.webp" alt="Two dads working out with dumbbells at an outdoor class" width="800" height="531" loading="lazy">
 
 **Is this class only for women?**
 
@@ -39,6 +42,7 @@ Absolutely. Many of our members are prenatal or postpartum, and workouts are eas
 ---
 
 ## Class Details
+{: #class-details}
 
 **Do I need to sign up ahead of time?**
 
@@ -52,7 +56,7 @@ Each class runs about 60 minutes, including warm-up, strength work, conditioning
 
 Classes typically have 6 to 15 people, with an average of around 8. It's small enough that your coach knows your name, your history, and what you're working toward.
 
-<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/group_indoor.webp" alt="Indoor class working out on mats at the Masonic Center in Downtown Edmonds" width="1600" height="1200" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/group-strength-class-indoors.webp" alt="Indoor class working out on mats at the Masonic Center in Downtown Edmonds" width="800" height="600" loading="lazy">
 
 **Where are classes held?**
 
@@ -65,10 +69,11 @@ Class moves indoors! Outdoor season doesn't mean weather roulette: if the rain s
 ---
 
 ## Family-Friendly
+{: #family-friendly}
 
 **Can I bring my kids?**
 
-<img class="img-responsive asf-img asf-img-small pull-left" src="assets/images/kids_handstands.webp" alt="Two kids doing handstands against the wall during class" width="1170" height="1500" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-left" src="assets/images/kids-doing-handstands-during-class.webp" alt="Two kids doing handstands against the wall during class" width="800" height="1026" loading="lazy">
 
 Yes! All Seasons Fitness is family-friendly, and while kids aren't part of the workout, they are always welcome to tag along while you move.
 
@@ -80,7 +85,7 @@ Most kids at class are somewhere between babyhood and about 8 years old, but all
 
 It depends on your kiddo! Some kids will roam around looking for new toys and kids to play with and others will never want to leave your side. For some of you, the goal is just getting out of the house and getting some movement in. Even if it's not perfect. If you're a mom and need to nurse or step aside for a moment that's totally okay too!
 
-<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/baby_playing_mom_workout.webp" alt="Baby playing with toys in the foreground while mom works out during class" width="1206" height="1513" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/mom-working-out-baby-playing-nearby.webp" alt="Baby playing with toys in the foreground while mom works out during class" width="800" height="1004" loading="lazy">
 
 **Is this childcare?**
 
@@ -96,8 +101,9 @@ No, kids come along and hang out while you train, but they stay with you during 
 ---
 
 ## Gear & Costs
+{: #gear-costs}
 
-<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/outdoor_with_kids.webp" alt="Mom holding baby while another member exercises at outdoor class" width="1600" height="1200" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/outdoor-class-with-kids.webp" alt="Mom holding baby while another member exercises at outdoor class" width="800" height="600" loading="lazy">
 
 **What should I bring?**
 
@@ -149,7 +155,7 @@ Yes! After your first class you have special access to a New Member Week, which 
       "name": "Is this class only for women?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No! Our classes are designed for all adults, regardless of gender. We welcome everyone who wants to get stronger, move more, and be part of a supportive community."
+        "text": "Nope! Our classes are designed for all adults, regardless of gender. We welcome everyone who wants to get stronger, move more, and be part of a supportive community."
       }
     },
     {
@@ -157,7 +163,7 @@ Yes! After your first class you have special access to a New Member Week, which 
       "name": "I'm not a parent, are these classes for me?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Absolutely! While All Seasons Fitness was built with parents in mind, these classes are for everyone. You don't need to be a parent to show up, get stronger, and be part of the community."
+        "text": "Absolutely! While All Seasons Fitness was built with parents in mind, these classes are for everyone. You don't need to be a parent to show up, get stronger, and be part of the community. And in fact, it's a nice balance to have a good amount of our members kids free too."
       }
     },
     {
@@ -189,7 +195,7 @@ Yes! After your first class you have special access to a New Member Week, which 
       "name": "What happens if it rains?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Class moves indoors! If the rain shows up during outdoor season, we'll let you know where to meet and the workout happens as planned."
+        "text": "Class moves indoors! Outdoor season doesn't mean weather roulette: if the rain shows up, we'll let you know where to meet and the workout happens as planned."
       }
     },
     {
@@ -197,7 +203,7 @@ Yes! After your first class you have special access to a New Member Week, which 
       "name": "Is this childcare?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, kids come along and hang out while you train, but they stay with you during class. It's bring-your-kids, not drop-off care. Everyone helps watch out for each other's kiddos, but your kiddo is your responsibility."
+        "text": "No, kids come along and hang out while you train, but they stay with you during class. Think of it as bring-your-kids, not drop-off care. Everyone does a fantastic job of collectively watching out for each other's kiddos but your kiddo is your responsibility."
       }
     },
     {
@@ -213,7 +219,7 @@ Yes! After your first class you have special access to a New Member Week, which 
       "name": "Do I need to sign up ahead of time?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, please! It helps us plan class and make sure equipment is ready for you."
+        "text": "Yes, please do! It helps us plan class and make sure equipment is ready for you."
       }
     },
     {
@@ -221,7 +227,7 @@ Yes! After your first class you have special access to a New Member Week, which 
       "name": "What ages of kids can come?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most kids at class are between babyhood and about 8 years old, but all ages are welcome, from newborns in carriers to big kids who bring a book."
+        "text": "Most kids at class are somewhere between babyhood and about 8 years old, but all ages are welcome, from newborns in carriers to big kids who bring a book."
       }
     },
     {
@@ -229,7 +235,7 @@ Yes! After your first class you have special access to a New Member Week, which 
       "name": "Can I bring my kids?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes! All Seasons Fitness is family-friendly. Kids aren't part of the workout but are always welcome to tag along while you move."
+        "text": "Yes! All Seasons Fitness is family-friendly. While kids aren't part of the workout, they are always welcome to tag along while you move."
       }
     },
     {
@@ -237,7 +243,7 @@ Yes! After your first class you have special access to a New Member Week, which 
       "name": "What do my kids do during class?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends on your kiddo! Some roam around looking for toys and kids to play with, others never want to leave your side. Bring snacks, toys, or whatever keeps them happy, and if you need to nurse or step aside for a moment, that's totally okay."
+        "text": "It depends on your kiddo! Some kids will roam around looking for new toys and kids to play with and others will never want to leave your side. For some of you, the goal is just getting out of the house and getting some movement in. Even if it's not perfect. If you're a mom and need to nurse or step aside for a moment that's totally okay too!"
       }
     },
     {
@@ -245,7 +251,7 @@ Yes! After your first class you have special access to a New Member Week, which 
       "name": "How much does it cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your first class is free. After that, memberships start at $62/month and class packs are available. See the memberships page at all-seasons-fitness.com/memberships.html for full pricing."
+        "text": "Your first class is free! After that, you can choose a membership or class pack that fits your schedule; see the memberships page for more info."
       }
     },
     {

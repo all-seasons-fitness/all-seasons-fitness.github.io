@@ -7,10 +7,10 @@
 permalink: /index.css
 ---
 
-// Hero gradient stops (kept exactly): #136988 teal → #15905F green
-// --pine darkens #15905F slightly to achieve AA contrast on solid UI elements
+// Hero gradient stops (kept exactly): #136988 teal → #12805A green
+// --pine darkens #12805A slightly to achieve AA contrast on solid UI elements
 $header-bg-color: #136988;
-$header-bg-color-secondary: #15905F;
+$header-bg-color-secondary: #12805A;
 $header-heading-color: #fff;
 $body-link-color: #136988;        // teal
 $body-text-color: #2b2f2e;        // charcoal
@@ -21,14 +21,14 @@ $section-headings-color: #1e4736; // pine
 // Google Fonts: loaded via <link> in _layouts/default.html (an @import here chains CSS → CSS → font)
 
 // ---- PALETTE ----
-// Derived from the hero gradient (#136988 teal → #15905F green)
+// Derived from the hero gradient (#136988 teal → #12805A green)
 :root {
     --pine:         #1e4736;  // deep forest green; white on it = 10.8:1 AAA ✓
     --teal:         #136988;  // blue-green; white on it = 6.2:1 AA ✓
     --cream:        #edf6f9;  // light teal tint — brand-aligned card/stripe background
     --charcoal:     #2b2f2e;  // soft near-black body text
     --muted:        #4f5f66;  // slate small print; 6.6:1 on white, 5.0:1 on gradient bottom #d8e2e7
-    --asf-gradient: linear-gradient(to right, #136988, #15905F);
+    --asf-gradient: linear-gradient(to right, #136988, #12805A);
 }
 
 // ---- SCROLL OFFSET for fixed nav ----
@@ -105,7 +105,7 @@ a:hover {
 // ---- HERO (homepage only) ----
 header.page-header {
     background-color: #136988;
-    background-image: linear-gradient(to right, #136988, #15905F);
+    background-image: linear-gradient(to right, #136988, #12805A);
     padding: 3.5rem 2rem 3rem;
     display: flex;
     flex-direction: column;
@@ -141,7 +141,7 @@ h1.project-tagline {
     font-family: 'Open Sans', sans-serif;
     font-weight: 400;
     font-size: 0.95em;
-    color: rgba(255, 255, 255, 0.82);
+    color: #ffffff;
     margin: 0 auto 1.8em;
     max-width: 80%;
 }
@@ -451,7 +451,7 @@ ul.nav.navbar-nav.navbar-right li a:hover {
 
 nav.navbar.navbar-default.navbar-fixed-top {
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
-    background-image: linear-gradient(to right, #136988, #15905F) !important;
+    background-image: linear-gradient(to right, #136988, #12805A) !important;
     background-color: #136988 !important;
 }
 
@@ -1397,3 +1397,48 @@ span.quote {
         font-size: 1.6rem;
     }
 }
+
+/* Phone-only sticky booking bar */
+.mobile-cta-bar { display: none; }
+@media (max-width: 600px) {
+  .mobile-cta-bar {
+    display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 900;
+    gap: 8px; padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+    background: #fff; box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.15);
+  }
+  .mobile-cta-bar a {
+    flex: 1; text-align: center; padding: 12px 8px; border-radius: 6px;
+    font-family: 'Signika', sans-serif; font-weight: 600; font-size: 18px; text-decoration: none;
+  }
+  .mobile-cta-book { background: #12805A; color: #fff; }
+  .mobile-cta-text { background: #fff; color: #136988; border: 2px solid #136988; }
+  body { padding-bottom: 70px; }
+}
+.faq-jump { font-family: 'Signika', sans-serif; margin: 0 0 1.5em; }
+.coach-photo { margin: 0 0 1.5em; text-align: center; }
+.coach-photo img { margin: 0 auto; max-width: 560px; width: 100%; height: auto; border-radius: 8px; }
+.coach-photo figcaption { margin-top: 0.6em; font-family: 'Signika', sans-serif; font-size: 1.1em; color: #1e4736; }
+.faq-jump a { color: #127471; font-weight: 600; }
+.faq-jump a:hover { color: #1e4736; }
+
+/* ---- Pricing cards ----
+   .main-content p/div are 1.3em each (compounds when nested), so every size here is explicit px. */
+.main-content .price-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 1.2em 0; font-size: 16px; }
+.main-content .price-card {
+    font-size: 16px; background: #fff; border: 1px solid rgba(30, 71, 54, 0.18); border-top: 5px solid #12805A;
+    border-radius: 10px; padding: 18px 16px 20px; text-align: center; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+.main-content .price-card .price-name { margin: 0 0 4px; font-size: 22px; color: var(--pine); }
+.main-content .price-card p { margin: 0; font-size: 16px; }
+.main-content .price-card .price-amount { font-family: 'Signika', sans-serif; font-size: 40px; font-weight: 700; color: var(--pine); line-height: 1.1; }
+.main-content .price-card .price-per { display: block; font-size: 16px; color: var(--muted); margin-bottom: 10px; }
+.main-content .price-card .price-desc { font-size: 17px; line-height: 1.45; }
+@media (max-width: 1000px) { .main-content .price-grid { grid-template-columns: 1fr; max-width: 460px; margin-left: auto; margin-right: auto; } }
+
+/* ---- Reviews page: add depth, keep photos and original quote cards ---- */
+.main-content .rating-card { display: flex; flex-direction: column; align-items: center; gap: 2px; max-width: 420px; margin: 0.8em auto 1.8em; padding: 18px 20px; background: var(--cream); border: 1px solid rgba(30, 71, 54, 0.15); border-radius: 12px; box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08); font-size: 16px; }
+.main-content .rating-card .rating-score { font-family: 'Signika', sans-serif; font-size: 52px; font-weight: 700; line-height: 1; color: var(--pine); }
+.main-content .rating-card .rating-stars { font-size: 28px; letter-spacing: 3px; color: #E3A008; }
+.main-content .rating-card .rating-text { font-size: 18px; color: var(--muted); }
+.page-reviews .main-content .testimonial { box-shadow: 0 3px 10px rgba(0, 0, 0, 0.09); }
+.page-reviews img.asf-img { box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18); }

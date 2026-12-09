@@ -6,7 +6,7 @@ permalink: /first-class.html
 layout: default
 html_title: "Book Your Free First Class | All Seasons Fitness"
 description: "Your first class at All Seasons Fitness is free. What to expect, what to bring and how to prepare for your first workout in Edmonds or Mountlake Terrace."
-image: /assets/images/coach_demo_indoor.webp
+image: /assets/images/coach-demonstrating-movement-indoor-class.webp
 ---
 
 
@@ -18,7 +18,7 @@ Tap the button below, enter your email, and we'll send you a link to pick a free
 
 ## What the Hour Looks Like
 
-<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/coach_demo_indoor.webp" alt="Coach demonstrating a banded row while the class watches at an indoor session" width="1600" height="1200" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/coach-demonstrating-movement-indoor-class.webp" alt="Coach demonstrating a banded row while the class watches at an indoor session" width="800" height="600" loading="lazy">
 
 Every class runs the same way: a warm-up built for that day's workout, 32–40 minutes of strength and conditioning work, and a cool-down that targets what you just trained. Your coach demonstrates every movement, helps you pick the right weights, and checks on you throughout. You'll never be left guessing what to do or how to do it. [Curious about the programming? Here's how the workouts are built.](/workouts.html)
 
@@ -32,7 +32,7 @@ No: this is the place you get in shape, not the place you prove you already are.
 
 ## What to Bring
 
-<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/squat_with_baby.webp" alt="Mom squatting with dumbbells while baby rides in a front carrier during class" width="1200" height="1600" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/mom-squat-holding-baby.webp" alt="Mom squatting with dumbbells while baby rides in a front carrier during class" width="800" height="1067" loading="lazy">
 
 Weights are provided. Here's what to bring:
 
@@ -52,7 +52,9 @@ We also 100% understand and respect the need for a kid free workout if you want 
 
 ## When You Get There
 
-Your coach will text you before your first class to check in on your injuries, ask questions and help you with everything you need, including exactly where to find us. We're outdoors in Mountlake Terrace June through September and indoors at the Masonic Center (510 Dayton Street) in Downtown Edmonds the rest of the year.
+<img class="img-responsive asf-img asf-img-small pull-left" src="assets/images/indoor-planks-masonic-center.webp" alt="Members holding planks on mats beside dumbbells on the wood floor of the indoor space at the Masonic Center" width="900" height="634" loading="lazy">
+
+Your coach will text you before your first class to check in on your injuries, ask questions and help you with everything you need, including exactly where to find us. We're outdoors in Mountlake Terrace June through September and indoors at the Masonic Center (510 Dayton Street) in Downtown Edmonds the rest of the year. [Get directions to the Masonic Center](https://www.google.com/maps/dir/?api=1&destination=510+Dayton+St+Edmonds+WA+98020).
 
 Plan to arrive 10 minutes early so you can settle in, meet your coach, and get set up without rushing.
 

@@ -14,3 +14,19 @@
   });
 })();
 </script>
+
+<!-- GA4 click tracking for booking links -->
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href*="pushpress.com"], a[href^="sms:"], a[href^="tel:"]');
+  if (!a || !window.gtag) return;
+  var h = a.getAttribute('href'), t = 'other';
+  if (h.indexOf('plan_d52a452e820d40') > -1) t = 'free_class';
+  else if (h.indexOf('plan_f0b86410ca5746') > -1 || h.indexOf('plan_a2d6a47efaf24f') > -1) t = 'gift_card';
+  else if (h.indexOf('/calendar') > -1) t = 'calendar';
+  else if (h.indexOf('pushpress.com') > -1) t = 'pushpress';
+  else if (h.indexOf('sms:') === 0) t = 'text_us';
+  else if (h.indexOf('tel:') === 0) t = 'call';
+  window.gtag('event', 'booking_click', { link_type: t, link_url: h });
+});
+</script>
