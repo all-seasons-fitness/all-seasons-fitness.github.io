@@ -35,7 +35,7 @@ You'll find coaching that meets you where you are and a community that genuinely
 
 ## The Workouts
 
-<img class="img-responsive asf-img" src="assets/images/outdoor-strength-class-dumbbells.webp" alt="Coach Brittany demonstrates the hinge position while coaching a member through dumbbell rows at an outdoor class" width="1000" height="750" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-left" style="max-width: 300px;" src="assets/images/outdoor-strength-class-dumbbells.webp" alt="Coach Brittany demonstrates the hinge position while coaching a member through dumbbell rows at an outdoor class" width="1000" height="750" loading="lazy">
 
 **Programmed for the year. Each workout has its purpose.**
 
