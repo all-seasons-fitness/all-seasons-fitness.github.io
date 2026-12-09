@@ -1377,7 +1377,8 @@ span.quote {
 }
 
 .main-content .gift-option .btn {
-    margin: 0;
+    display: table;
+    margin: 0 auto;
 }
 
 // ---- SMALL PRINT on phones ----
