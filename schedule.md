@@ -6,7 +6,7 @@ permalink: /schedule.html
 layout: default
 html_title: "Class Schedule | All Seasons Fitness, Edmonds WA"
 description: "Weekly class schedule for All Seasons Fitness in Edmonds and Mountlake Terrace, WA. Morning and evening classes five days a week."
-image: /assets/images/coaches-and-members-community-photo.webp
+image: /assets/images/social-share-community.jpg
 ---
 
 <img class="img-responsive asf-img" src="assets/images/coaches-and-members-community-photo.webp" alt="Coaches Brittany and Kristina with the full All Seasons Fitness community" width="1000" height="750" loading="lazy">
