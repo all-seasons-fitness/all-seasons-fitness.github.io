@@ -1,17 +1,16 @@
-<!-- jQuery Version 1.11.0 -->
-<script src="{{ 'assets/js/jquery-1.11.0.js' }}"></script>
-
-<!-- Bootstrap Core JavaScript -->
-<script src="{{ 'assets/js/bootstrap.min.js' }}"></script>
-
-<!-- Plugin JavaScript -->
-<!-- <script src="{{ "/js/jquery.easing.min.js" }}"></script> -->
-<!-- <script src="{{ "/js/classie.js" }}"></script> -->
-<!-- <script src="{{ "/js/cbpAnimatedHeader.js" }}"></script> -->
-
-<!-- Custom Theme JavaScript -->
-<!-- <script src="{{ "/js/freelancer.js" }}"></script> -->
-
-<!-- Nav bar JavaScript -->
-<!-- <script src="{{ 'assets/js/nav.js' }}"></script> -->
-
+<!-- Mobile nav toggle (replaces jQuery + Bootstrap JS; CSS only needs the `in` class) -->
+<script>
+(function () {
+  var btn = document.querySelector('.navbar-toggle');
+  var menu = btn && document.querySelector(btn.getAttribute('data-target'));
+  if (!menu) return;
+  btn.classList.add('collapsed');
+  btn.setAttribute('aria-expanded', 'false');
+  btn.setAttribute('aria-controls', menu.id);
+  btn.addEventListener('click', function () {
+    var open = menu.classList.toggle('in');
+    btn.classList.toggle('collapsed', !open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+})();
+</script>

@@ -4,8 +4,9 @@ band_title: Your First Class
 short_name: first-class
 permalink: /first-class.html
 layout: default
-html_title: "Book Your Free First Class | All Seasons Fitness, Edmonds & Mountlake Terrace, WA"
-description: "Your first class at All Seasons Fitness is free. Here's what to expect, what to bring, and how to prepare for your first workout in Edmonds or Mountlake Terrace, WA."
+html_title: "Book Your Free First Class | All Seasons Fitness"
+description: "Your first class at All Seasons Fitness is free. What to expect, what to bring and how to prepare for your first workout in Edmonds or Mountlake Terrace."
+image: /assets/images/coach_demo_indoor.webp
 ---
 
 
@@ -17,7 +18,7 @@ Tap the button below, enter your email, and we'll send you a link to pick a free
 
 ## What the Hour Looks Like
 
-<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/coach_demo_indoor.webp" alt="Coach demonstrating a banded row while the class watches at an indoor session" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/coach_demo_indoor.webp" alt="Coach demonstrating a banded row while the class watches at an indoor session" width="1600" height="1200" loading="lazy">
 
 Every class runs the same way: a warm-up built for that day's workout, 32–40 minutes of strength and conditioning work, and a cool-down that targets what you just trained. Your coach demonstrates every movement, helps you pick the right weights, and checks on you throughout. You'll never be left guessing what to do or how to do it. [Curious about the programming? Here's how the workouts are built.](/workouts.html)
 
@@ -31,7 +32,7 @@ No: this is the place you get in shape, not the place you prove you already are.
 
 ## What to Bring
 
-<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/squat_with_baby.webp" alt="Mom squatting with dumbbells while baby rides in a front carrier during class" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/squat_with_baby.webp" alt="Mom squatting with dumbbells while baby rides in a front carrier during class" width="1200" height="1600" loading="lazy">
 
 Weights are provided. Here's what to bring:
 

@@ -33,6 +33,8 @@
       "description": "Small-group strength and conditioning classes for adults in Edmonds and Mountlake Terrace, WA. Kids welcome at every class. Your first class is free.",
       "url": "https://all-seasons-fitness.com",
       "image": "https://all-seasons-fitness.com/assets/images/class_indoor_large.jpg",
+      "logo": "https://all-seasons-fitness.com/assets/images/apple-touch-icon.png",
+      "hasMap": "https://www.google.com/maps?cid=8507868578149978678",
       "telephone": "+14253812306",
       "email": "Brittany@all-seasons-fitness.com",
       "address": {
@@ -86,7 +88,11 @@
         }
       ],
       "priceRange": "$$",
-      "sameAs": ["https://www.facebook.com/groups/721088668952518/"]
+      "sameAs": [
+        "https://www.facebook.com/groups/721088668952518/",
+        "https://www.google.com/maps?cid=8507868578149978678",
+        "https://www.google.com/search?kgmid=/g/11mcp5gfd7"
+      ]
     }
     </script>
   </head>
@@ -96,7 +102,7 @@
     {% if page.short_name == 'home' %}
     {% include holiday-banner.html %}
     <header class="page-header" role="banner">
-      <h2 class="project-tagline">{{ site.description | default: site.github.project_tagline }}</h2>
+      <h1 class="project-tagline">{{ site.description | default: site.github.project_tagline }}</h1>
       {% if page.hero_sub1 %}
         <p class="hero-sub1">{{ page.hero_sub1 }}</p>
       {% endif %}
