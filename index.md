@@ -22,6 +22,8 @@ Coaches who know your name, prices that won't break the bank, and a community th
 
 ## Who It's For
 
+<img class="img-responsive asf-img asf-img-small pull-right" style="max-width: 240px;" src="assets/images/coach-kristina-coaching-dumbbell-press.webp" alt="Coach Kristina smiling while spotting a member's dumbbell chest press at an indoor class, with kids playing in the background" width="768" height="1024" loading="lazy">
+
 We welcome all genders and all fitness backgrounds. Whether you're:
 
 - Brand new to fitness
@@ -43,8 +45,6 @@ Every ASF session comes from a full-year training plan, and we're looking at mor
 - **One hour, zero filler.** A warm-up built for that day's lifts, 32–40 minutes of real work, and a cool-down that targets exactly what you loaded. In and out in 60.
 - **Scaled for whoever shows up.** Every session is written with modification paths already built in, before it's ever coached. Coming back from an injury, brand new to lifting, pregnant or postpartum, or chasing a heavier dumbbell than last month: your coach already knows your version of today's workout and will help you through it.
 - **Dumbbells, bands, and smart programming.** That's it. That's the whole equipment list. The challenge comes from design (tempo, volume, density), not from more stuff.
-
-<p><img class="img-responsive asf-img asf-img-small asf-img-float-center" style="max-width: 300px;" src="assets/images/coach-kristina-coaching-dumbbell-press.webp" alt="Coach Kristina smiling while spotting a member's dumbbell chest press at an indoor class, with kids playing in the background" width="768" height="1024" loading="lazy"></p>
 
 <p><small><em>Indoors October–May, moving outdoors June through September.</em></small></p>
 
