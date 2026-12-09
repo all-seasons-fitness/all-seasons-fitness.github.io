@@ -169,7 +169,7 @@ h1.project-tagline,
 
 .hero-ridge-img {
     position: absolute;
-    bottom: -20px;
+    bottom: 0;                   // full rounded bottom edge (was -20px, which cut it flat)
     left: 50%;                   // centered; its top is cropped by .hero-ridge so only the
     transform: translateX(-50%); // bottom curve swoops down into the hero
     width: 72%;
@@ -1269,6 +1269,11 @@ span.quote {
 
 // ---- GIFT CARDS (holiday banner + gift card sections) ----
 // Banner sits under the fixed nav (body already has padding-top for the nav) and above the hero.
+// While the banner is showing, the hero sits flush under it (Bootstrap gives .page-header a 42px top margin)
+.holiday-banner:not([style*="none"]) ~ header.page-header {
+    margin-top: 0;
+}
+
 .holiday-banner {
     background: var(--cream);
     border-bottom: 3px solid var(--teal);
