@@ -848,6 +848,47 @@ span.quote {
     font-size: 1em;
 }
 
+// ---- MEMBERSHIPS KIDS FEATURE (photo beside the always-free-kids message) ----
+.main-content .kids-feature {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5em;
+    margin: 1.8em 0 0.5em;
+}
+
+.main-content .kids-feature img.asf-img {
+    flex: 0 0 auto;
+    width: 150px;
+    max-width: 150px;
+    height: auto;
+    margin: 0;
+}
+
+.main-content .kids-feature .kids-feature-text {
+    max-width: 22em;
+    color: var(--charcoal);
+}
+
+.main-content .kids-feature .kids-feature-text strong {
+    display: block;
+    font-family: "Signika", sans-serif;
+    font-size: 1.25em;
+    color: var(--pine);
+    margin-bottom: 0.3em;
+}
+
+.main-content .kids-feature .kids-feature-text p {
+    margin: 0;
+}
+
+@media screen and (max-width: 42em) {
+    .main-content .kids-feature {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
 // ---- MEMBERSHIPS DISCOUNT CALLOUT ----
 .main-content .discount-callout {
     background: var(--asf-gradient);

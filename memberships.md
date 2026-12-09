@@ -44,7 +44,13 @@ image: /assets/images/outdoor-strength-class-dumbbells.webp
 
 <div style="margin-top: 1.2em;"><small style="color: var(--muted);"><strong>Life happens, and your membership can keep up:</strong><br>you can cancel, pause, or downgrade with 3 days' notice. Upgrades can happen whenever you need them!</small></div>
 
-<div style="margin-top: 0.8em;"><small style="color: var(--muted);"><strong>Kids come to class with you, always free.</strong><br>They hang out nearby while you train: bring-your-kids, not drop-off childcare.</small></div>
+<div class="kids-feature">
+<img class="asf-img" src="assets/images/dad-lifting-child-overhead-family-workout.webp" alt="Dad lifting child overhead while mom works out with dumbbells" width="800" height="1372" loading="lazy">
+<div class="kids-feature-text">
+<strong>Kids come to class with you, always free.</strong>
+<p>They hang out nearby while you train: bring-your-kids, not drop-off childcare.</p>
+</div>
+</div>
 
 <div style="text-align: center; margin: 1.5em 0 0;"><a href="https://allseasonsfitness.pushpress.com/landing/plans/plan_d52a452e820d40/login" class="btn section-btn" target="_blank" rel="noopener noreferrer">Start With a Free Class</a></div>
 
@@ -81,8 +87,6 @@ image: /assets/images/outdoor-strength-class-dumbbells.webp
 {% include gift-cards-evergreen.html %}
 
 ---
-
-<img class="img-responsive asf-img center-block" style="max-width: 220px; margin: 0 auto 1.5em;" src="assets/images/dad-lifting-child-overhead-family-workout.webp" alt="Dad lifting child overhead while mom works out with dumbbells" width="800" height="1372" loading="lazy">
 
 <div class="testimonial">
 "I have been working out with Brittany at All Seasons Fitness for over 2.5 years. It is my favorite workout class I have ever done, and even better I get to bring my daughter along and show her all different types of strong women!"
