@@ -9,6 +9,8 @@ description: "Weekly class schedule for All Seasons Fitness in Edmonds and Mount
 image: /assets/images/coaches-and-members-community-photo.webp
 ---
 
+**New here?** All Seasons Fitness is small-group strength and conditioning, and kids are welcome to come along for free. Your first class is free, and you can choose any time below. Not sure what to expect? [See what your first class looks like](/first-class.html).
+
 <img class="img-responsive asf-img" src="assets/images/coaches-and-members-community-photo.webp" alt="Coaches Brittany and Kristina with the full All Seasons Fitness community" width="1000" height="750" loading="lazy">
 
 <div class="location-callout">Indoors at the Masonic Center (510 Dayton Street) in Downtown Edmonds, moving outdoors to Mountlake Terrace every summer. Exact directions are included when you book your class. <a href="https://www.google.com/maps/dir/?api=1&destination=510+Dayton+St+Edmonds+WA+98020" target="_blank" rel="noopener noreferrer">Directions to the Masonic Center</a>.</div>
