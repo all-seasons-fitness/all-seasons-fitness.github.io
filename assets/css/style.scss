@@ -848,6 +848,35 @@ span.quote {
     font-size: 1em;
 }
 
+// ---- MEMBERSHIPS DISCOUNT CALLOUT ----
+.main-content .discount-callout {
+    background: var(--asf-gradient);
+    color: #fff;
+    border-radius: 12px;
+    padding: 1.2em 1.6em;
+    margin: 1.5em 0 0.5em;
+    text-align: center;
+    font-size: 1em;
+}
+
+.main-content .discount-callout p {
+    color: #fff;
+    margin: 0 0 0.6em;
+}
+
+.main-content .discount-callout .discount-title {
+    font-family: "Signika", sans-serif;
+    font-weight: 700;
+    font-size: 1.4em;
+    margin-bottom: 0.3em;
+}
+
+.main-content .discount-callout .discount-link {
+    color: #FFED4D;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
 // ---- MAILCHIMP SIGNUP FORM ----
 .mc-signup {
     background: var(--cream);

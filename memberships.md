@@ -71,14 +71,14 @@ image: /assets/images/outdoor-strength-class-dumbbells.webp
 </div>
 </div>
 
+<div class="discount-callout">
+<p class="discount-title">Save 20% when you train together</p>
+<p>20% off for partners and spouses training together. Discount also available for members who bring their own dumbbells.</p>
+<a class="discount-link" href="mailto:Brittany@all-seasons-fitness.com">Contact Brittany for details</a>
+</div>
+
 <img class="img-responsive asf-img center-block" style="max-width: 320px; margin-top: 1.5em;" src="assets/images/dad-lifting-child-overhead-family-workout.webp" alt="Dad lifting child overhead while mom works out with dumbbells" width="800" height="1372" loading="lazy">
 
-<div class="promo-callout discount-callout">
-<strong>Discounts available</strong>
-20% off for partners and spouses training together.<br>
-Discount also available for members who bring their own dumbbells.<br>
-<a href="mailto:Brittany@all-seasons-fitness.com">Contact Brittany</a> for details.
-</div>
 
 ---
 
