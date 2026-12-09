@@ -187,7 +187,7 @@ distrust absolute links.
 
 - Booking/calendar: `https://allseasonsfitness.pushpress.com/landing/calendar`
 - Free class signup: `https://allseasonsfitness.pushpress.com/landing/plans/plan_d52a452e820d40/login`
-- Facebook community: `https://www.facebook.com/groups/721088668952518/`
+- Facebook community: `https://www.facebook.com/groups/allseasonsfitness`
 - Mailchimp list: `https://all-seasons-fitness.us3.list-manage.com/subscribe/post?u=af30da5a7004758f9b2a0a65c&id=caad5066fd`
 
 ---
