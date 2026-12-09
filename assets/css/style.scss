@@ -1422,7 +1422,7 @@ span.quote {
 .faq-jump a:hover { color: #1e4736; }
 
 /* ---- Pricing cards ---- */
-.price-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 1.2em 0; }
+.price-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 1.2em 0; }
 .price-card {
     background: #fff; border: 1px solid rgba(30, 71, 54, 0.18); border-top: 5px solid #12805A;
     border-radius: 10px; padding: 1.1em 1.1em 1.2em; text-align: center;
@@ -1430,10 +1430,10 @@ span.quote {
 }
 .main-content .price-card .price-name { margin: 0.1em 0 0.2em; font-size: 1.1em; color: var(--pine); }
 .main-content .price-card p { margin: 0; }
-.main-content .price-card .price-amount { font-family: 'Signika', sans-serif; font-size: 2.2em; font-weight: 700; color: var(--pine); line-height: 1.1; }
-.main-content .price-card .price-per { display: block; font-size: 0.85em; color: var(--muted); margin-bottom: 0.7em; }
-.main-content .price-card .price-desc { font-size: 0.85em; line-height: 1.45; }
-@media (max-width: 800px) { .price-grid { grid-template-columns: 1fr; } }
+.main-content .price-card .price-amount { font-family: 'Signika', sans-serif; font-size: 1.9em; font-weight: 700; color: var(--pine); line-height: 1.1; }
+.main-content .price-card .price-per { display: block; font-size: 0.78em; color: var(--muted); margin-bottom: 0.7em; }
+.main-content .price-card .price-desc { font-size: 0.78em; line-height: 1.45; }
+@media (max-width: 1000px) { .price-grid { grid-template-columns: 1fr; max-width: 460px; margin-left: auto; margin-right: auto; } }
 
 /* ---- Testimonial cards (restyle) ---- */
 .main-content .testimonial {
