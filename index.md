@@ -35,6 +35,8 @@ You'll find coaching that meets you where you are and a community that genuinely
 
 <img class="img-responsive asf-img" src="assets/images/outdoor-strength-class-dumbbells.webp" alt="Coach Brittany demonstrates the hinge position while coaching a member through dumbbell rows at an outdoor class" width="1000" height="750" loading="lazy">
 
+<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/coach-kristina-coaching-dumbbell-press.webp" alt="Coach Kristina smiling while spotting a member's dumbbell chest press at an indoor class, with kids playing in the background" width="768" height="1024" loading="lazy">
+
 **Programmed for the year. Each workout has its purpose.**
 
 Every ASF session comes from a full-year training plan, and we're looking at more than just a random leg day and arm day. We train strength, power, agility, balance, mobility, single-leg work, rotation, everything a body needs to do. It's programmed on purpose across every plane you move in, and sequenced so it builds week to week. Movements never repeat two classes in a row, and every month is stress-tested before it hits the floor.
