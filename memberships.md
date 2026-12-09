@@ -73,7 +73,6 @@ image: /assets/images/outdoor-strength-class-dumbbells.webp
 
 <div class="discount-callout">
 <p><strong>20% off</strong> for partners and spouses training together. Discount also available for members who bring their own dumbbells.</p>
-<a class="discount-link" href="mailto:Brittany@all-seasons-fitness.com">Contact Brittany for details</a>
 </div>
 
 
