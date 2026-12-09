@@ -42,6 +42,10 @@ image: /assets/images/outdoor-strength-class-dumbbells.webp
 </div>
 </div>
 
+<div class="discount-callout">
+<p><strong>20% off</strong> for partners and spouses training together. Discount also available for members who bring their own dumbbells.</p>
+</div>
+
 <div style="margin-top: 1.2em;"><small style="color: var(--muted);"><strong>Life happens, and your membership can keep up:</strong><br>you can cancel, pause, or downgrade with 3 days' notice. Upgrades can happen whenever you need them!</small></div>
 
 <div class="kids-feature">
@@ -76,12 +80,6 @@ image: /assets/images/outdoor-strength-class-dumbbells.webp
 <p class="price-desc">No commitment, come when you can.</p>
 </div>
 </div>
-
-<div class="discount-callout">
-<p><strong>20% off</strong> for partners and spouses training together. Discount also available for members who bring their own dumbbells.</p>
-</div>
-
-
 ---
 
 {% include gift-cards-evergreen.html %}
