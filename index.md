@@ -35,8 +35,6 @@ You'll find coaching that meets you where you are and a community that genuinely
 
 <img class="img-responsive asf-img" src="assets/images/outdoor-strength-class-dumbbells.webp" alt="Coach Brittany demonstrates the hinge position while coaching a member through dumbbell rows at an outdoor class" width="1000" height="750" loading="lazy">
 
-<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/coach-kristina-coaching-dumbbell-press.webp" alt="Coach Kristina smiling while spotting a member's dumbbell chest press at an indoor class, with kids playing in the background" width="768" height="1024" loading="lazy">
-
 **Programmed for the year. Each workout has its purpose.**
 
 Every ASF session comes from a full-year training plan, and we're looking at more than just a random leg day and arm day. We train strength, power, agility, balance, mobility, single-leg work, rotation, everything a body needs to do. It's programmed on purpose across every plane you move in, and sequenced so it builds week to week. Movements never repeat two classes in a row, and every month is stress-tested before it hits the floor.
@@ -45,6 +43,8 @@ Every ASF session comes from a full-year training plan, and we're looking at mor
 - **One hour, zero filler.** A warm-up built for that day's lifts, 32–40 minutes of real work, and a cool-down that targets exactly what you loaded. In and out in 60.
 - **Scaled for whoever shows up.** Every session is written with modification paths already built in, before it's ever coached. Coming back from an injury, brand new to lifting, pregnant or postpartum, or chasing a heavier dumbbell than last month: your coach already knows your version of today's workout and will help you through it.
 - **Dumbbells, bands, and smart programming.** That's it. That's the whole equipment list. The challenge comes from design (tempo, volume, density), not from more stuff.
+
+<p><img class="img-responsive asf-img asf-img-small asf-img-float-center" style="max-width: 300px;" src="assets/images/coach-kristina-coaching-dumbbell-press.webp" alt="Coach Kristina smiling while spotting a member's dumbbell chest press at an indoor class, with kids playing in the background" width="768" height="1024" loading="lazy"></p>
 
 <p><small><em>Indoors October–May, moving outdoors June through September.</em></small></p>
 
