@@ -19,7 +19,10 @@ image: /assets/images/coaches-and-members-community-photo.webp
 | Saturday | 8am · Brittany <br/> 9:15am · Kristina |
 | Sunday | 9:15am · Brittany/Kristina |
 
-<div style="text-align: center; margin: 1.5em 0;"><a href="https://allseasonsfitness.pushpress.com/landing/calendar" class="btn btn-alt" target="_blank" rel="noopener noreferrer">View Full Calendar</a></div>
+<div style="text-align: center; margin: 1.5em 0;">
+<a href="https://allseasonsfitness.pushpress.com/landing/plans/plan_d52a452e820d40/login" class="btn section-btn" target="_blank" rel="noopener noreferrer">Book Your Free Class</a>
+<a href="https://allseasonsfitness.pushpress.com/landing/calendar" class="btn btn-alt" target="_blank" rel="noopener noreferrer">View Full Calendar</a>
+</div>
 
 ---
 
