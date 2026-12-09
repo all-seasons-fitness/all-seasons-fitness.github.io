@@ -867,11 +867,17 @@ span.quote {
 .main-content .discount-callout .discount-title {
     font-family: "Signika", sans-serif;
     font-weight: 700;
-    font-size: 1.4em;
+    font-size: 1.9rem;
+    line-height: 1.2;
     margin-bottom: 0.3em;
 }
 
+.main-content .discount-callout p:not(.discount-title) {
+    font-size: 1.15rem;
+}
+
 .main-content .discount-callout .discount-link {
+    font-size: 1.15rem;
     color: #FFED4D;
     font-weight: 700;
     text-decoration: underline;
