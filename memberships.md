@@ -82,7 +82,7 @@ image: /assets/images/outdoor-strength-class-dumbbells.webp
 
 ---
 
-<img class="img-responsive asf-img center-block" style="width: 100%; max-width: 420px; height: 240px; object-fit: cover; object-position: center 30%; margin: 0 auto 1.5em;" src="assets/images/dad-lifting-child-overhead-family-workout.webp" alt="Dad lifting child overhead while mom works out with dumbbells" width="800" height="1372" loading="lazy">
+<img class="img-responsive asf-img center-block" style="max-width: 220px; margin: 0 auto 1.5em;" src="assets/images/dad-lifting-child-overhead-family-workout.webp" alt="Dad lifting child overhead while mom works out with dumbbells" width="800" height="1372" loading="lazy">
 
 <div class="testimonial">
 "I have been working out with Brittany at All Seasons Fitness for over 2.5 years. It is my favorite workout class I have ever done, and even better I get to bring my daughter along and show her all different types of strong women!"
