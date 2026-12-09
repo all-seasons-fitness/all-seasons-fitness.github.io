@@ -4,15 +4,16 @@ permalink: /
 show_gh_info: false
 title: All Seasons Fitness
 short_name: home
-html_title: "All Seasons Fitness | Group Strength Classes in Edmonds & Mountlake Terrace, WA"
-description: "Small-group strength and conditioning classes for adults in Edmonds and Mountlake Terrace, WA. Kids welcome at every class. Your first class is free."
+html_title: "All Seasons Fitness | Group Strength Classes in Edmonds, WA"
+description: "Small-group strength classes for adults in Edmonds and Mountlake Terrace, WA. Kids welcome at every class. Your first class is free."
+image: /assets/images/coaches_community.webp
 hero_sub1: "Kids Welcome. All Levels. Every Season."
 hero_sub2: "Your first class is free."
 ---
 
 Coaches who know your name, prices that won't break the bank, and a community that truly shows up for each other.
 
-<img class="img-responsive asf-img" src="assets/images/plank_lineup.webp" alt="Class members holding a plank line outdoors with kids nearby" loading="lazy">
+<img class="img-responsive asf-img" src="assets/images/plank_lineup.webp" alt="Class members holding a plank line outdoors with kids nearby" width="1200" height="900" loading="lazy">
 
 <div style="text-align: center; margin: 1.5em 0;">
 <a href="https://allseasonsfitness.pushpress.com/landing/plans/plan_d52a452e820d40/login" class="btn section-btn" target="_blank" rel="noopener noreferrer">Book Your Free Class</a>
@@ -32,7 +33,7 @@ You'll find coaching that meets you where you are and a community that genuinely
 
 ## The Workouts
 
-<img class="img-responsive asf-img" src="assets/images/outdoor_class_dumbbells.webp" alt="Coach Brittany demonstrates the hinge position while coaching a member through dumbbell rows at an outdoor class" loading="lazy">
+<img class="img-responsive asf-img" src="assets/images/outdoor_class_dumbbells.webp" alt="Coach Brittany demonstrates the hinge position while coaching a member through dumbbell rows at an outdoor class" width="1200" height="900" loading="lazy">
 
 **Programmed for the year. Each workout has its purpose.**
 

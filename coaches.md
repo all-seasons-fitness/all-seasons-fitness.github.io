@@ -4,13 +4,14 @@ band_title: About the Coaches
 short_name: coaches
 permalink: /coaches.html
 layout: default
-html_title: "Meet the Coaches | All Seasons Fitness, Edmonds & Mountlake Terrace"
-description: "Meet Brittany and Kristina, the coaches at All Seasons Fitness in Edmonds and Mountlake Terrace, WA. Experienced trainers who bring energy and real-life perspective to every class."
+html_title: "Meet the Coaches | All Seasons Fitness, Edmonds WA"
+description: "Meet Brittany and Kristina, the coaches at All Seasons Fitness in Edmonds and Mountlake Terrace, WA. Real-life perspective and energy in every class."
+image: /assets/images/coaches_community.webp
 ---
 
 ## Brittany, Owner & Head Coach
 
-<img class="img-responsive asf-img pull-right asf-img-small" src="assets/images/brittany.webp" alt="Brittany, Owner and Head Coach of All Seasons Fitness" loading="lazy">
+<img class="img-responsive asf-img pull-right asf-img-small" src="assets/images/brittany.webp" alt="Brittany, Owner and Head Coach of All Seasons Fitness" width="1440" height="1800" loading="lazy">
 
 Hi! I'm Brittany, proud mama to two girls and a Pacific Northwest transplant from Humboldt County, CA. I've been in the fitness industry for almost 20 years, primarily in group coaching and gym management. All Seasons Fitness was born when my first daughter arrived and I realized how few options existed for parents who wanted to move their bodies without leaving their kids behind.
 
@@ -24,7 +25,7 @@ Thank you for being here!
 
 ## Kristina, Coach
 
-<img class="img-responsive asf-img pull-left asf-img-small" src="assets/images/kristina.webp" alt="Kristina, Coach at All Seasons Fitness" loading="lazy">
+<img class="img-responsive asf-img pull-left asf-img-small" src="assets/images/kristina.webp" alt="Kristina, Coach at All Seasons Fitness" width="1080" height="1440" loading="lazy">
 
 Hey! I'm Kristina Taiwo, born and raised in the Pacific Northwest and a lifelong athlete. I competed in track and field at the University of Washington, where I earned All-American honors and a Pac-12 title. That experience taught me a lot about what it takes to perform, but it's coaching and community that have kept me in this field ever since.
 

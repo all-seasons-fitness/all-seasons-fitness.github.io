@@ -147,3 +147,49 @@ class ScheduleConsistencyTest < Minitest::Test
     MSG
   end
 end
+
+# SEO guards. Each of these was found wrong in the Dec 2026 audit and is a
+# silent failure: nothing breaks, the site just gets quietly worse in search.
+class SeoTest < Minitest::Test
+  PAGES = html_pages.reject { |f| f.end_with?("404.html") }
+
+  def test_each_page_has_exactly_one_h1
+    PAGES.each do |f|
+      n = Nokogiri::HTML(File.read(f)).css("h1").size
+      assert_equal 1, n, "#{f.sub("#{SITE}/", '')} has #{n} <h1> elements, expected 1"
+    end
+  end
+
+  # Google truncates titles near 60 characters and descriptions near 155-160.
+  def test_titles_and_descriptions_fit_in_search_results
+    PAGES.each do |f|
+      d = Nokogiri::HTML(File.read(f))
+      rel = f.sub("#{SITE}/", "")
+      title = d.at("title").text.strip
+      desc = d.at('meta[name="description"]')["content"].strip
+      assert_operator title.length, :<=, 60, "#{rel} title is #{title.length} chars: #{title}"
+      assert_operator desc.length, :<=, 160, "#{rel} description is #{desc.length} chars"
+    end
+  end
+
+  # head-custom.html used to emit a second set of og: tags next to jekyll-seo-tag's.
+  def test_social_tags_are_not_duplicated
+    PAGES.each do |f|
+      d = Nokogiri::HTML(File.read(f))
+      %w[og:title og:description og:image og:url].each do |prop|
+        n = d.css(%(meta[property="#{prop}"])).size
+        assert_equal 1, n, "#{f.sub("#{SITE}/", '')} has #{n} #{prop} tags, expected 1"
+      end
+    end
+  end
+
+  # Images without width/height cause layout shift (a Core Web Vitals metric).
+  def test_content_images_declare_dimensions
+    PAGES.each do |f|
+      Nokogiri::HTML(File.read(f)).css("main img").each do |img|
+        assert img["width"] && img["height"],
+          "#{f.sub("#{SITE}/", '')}: #{img['src']} has no width/height"
+      end
+    end
+  end
+end

@@ -209,4 +209,6 @@ distrust absolute links.
   attributing it to the business) despite an earlier note here claiming otherwise.
   Removed 2026-09-17. There is no blog; adding a file here publishes it.
 - Bootstrap CSS is served as a local file (`assets/css/bootstrap.min.css`), not from a CDN.
-- The site has no JavaScript framework — all interactivity is minimal and done inline or via included scripts.
+- The site has no JavaScript framework or jQuery — the mobile nav toggle is a few inline lines in `_includes/js.html` (the CSS only needs the `in` class). Don't re-add jQuery/Bootstrap JS for it.
+- Open Graph / Twitter tags come from `{% seo %}` (jekyll-seo-tag) only. Set `image:` and `description:` in a page's front matter for its social preview; don't add `og:` tags to `head-custom.html` (that duplicated them before).
+- CI enforces one `<h1>` per page, titles ≤ 60 characters, descriptions ≤ 160, and `width`/`height` on content images.

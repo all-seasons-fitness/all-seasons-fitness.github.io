@@ -4,8 +4,9 @@ band_title: "Memberships, Class Packs &amp; Drop-Ins"
 short_name: memberships
 permalink: /memberships.html
 layout: default
-html_title: "Memberships & Pricing | All Seasons Fitness, Edmonds & Mountlake Terrace, WA"
-description: "New members: first class free, then one week unlimited for $20. Monthly memberships from $62, class packs, and drop-ins in Edmonds & Mountlake Terrace. No long-term commitments."
+html_title: "Memberships & Pricing | All Seasons Fitness, Edmonds"
+description: "First class free, then one week unlimited for $20. Monthly memberships from $62, class packs and drop-ins in Edmonds & Mountlake Terrace. No commitments."
+image: /assets/images/outdoor_class_dumbbells.webp
 ---
 
 <div class="promo-callout">
@@ -39,7 +40,7 @@ description: "New members: first class free, then one week unlimited for $20. Mo
 
 ## Class Packs & Drop-Ins
 
-<img class="img-responsive asf-img asf-img-small pull-left" src="assets/images/dad_lifting_kid.webp" alt="Dad lifting child overhead while mom works out with dumbbells" loading="lazy">
+<img class="img-responsive asf-img asf-img-small pull-left" src="assets/images/dad_lifting_kid.webp" alt="Dad lifting child overhead while mom works out with dumbbells" width="1194" height="2048" loading="lazy">
 
 **10-Class Pack: $185** <small style="color: var(--muted);">($18.50 per class)</small>
 <small style="color: var(--muted); display: block; margin-top: 0.2em;">Great for new members who want flexibility before committing to a membership. Expires in 6 months.</small>

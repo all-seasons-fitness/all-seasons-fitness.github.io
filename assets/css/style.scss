@@ -116,7 +116,7 @@ header.page-header {
 }
 
 // Dominant headline: largest, tight leading, breathing room below
-h2.project-tagline {
+h1.project-tagline {
     color: #fff;
     opacity: 1; // Cayman theme sets opacity: 0.7 on .project-tagline — override to full white
     max-width: 90%;
@@ -147,7 +147,7 @@ h2.project-tagline {
 }
 
 // Hero text content stays above the ridge (z-index: 1 over ridge's z-index: 0)
-h2.project-tagline,
+h1.project-tagline,
 .hero-sub1,
 .hero-sub2 {
     position: relative;
@@ -921,7 +921,7 @@ span.quote {
     .main-content {
         max-width: min(900px, 92%);
     }
-    h2.project-tagline {
+    h1.project-tagline {
         font-size: 1.9em;
     }
     .hero-sub1 {
@@ -965,7 +965,7 @@ span.quote {
         max-width: 90%;
         margin: auto;
     }
-    h2.project-tagline {
+    h1.project-tagline {
         font-size: 2.3em;
     }
     .main-content h1 {
@@ -1002,7 +1002,7 @@ span.quote {
     .main-content {
         max-width: 95%;
     }
-    h2.project-tagline {
+    h1.project-tagline {
         font-size: 1.8em;
         text-align: center;
         width: 100%;
