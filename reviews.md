@@ -11,7 +11,11 @@ image: /assets/images/members-dumbbell-overhead-press-outdoor.webp
 
 ## What Members Are Saying
 
-<p style="text-align: center; font-size: 1.6em; margin: 0.5em 0 1.5em;">★★★★★&ensp;<strong>Rated 5.0 on Google</strong> across 40+ reviews</p>
+<div class="rating-card">
+<span class="rating-score">5.0</span>
+<span class="rating-stars" aria-hidden="true">★★★★★</span>
+<span class="rating-text">Rated 5.0 on Google across 40+ reviews</span>
+</div>
 
 <img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/members-dumbbell-overhead-press-outdoor.webp" alt="Members pressing dumbbells overhead together at an outdoor class" width="800" height="541" loading="lazy">
 

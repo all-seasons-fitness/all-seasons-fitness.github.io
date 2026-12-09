@@ -1434,3 +1434,11 @@ span.quote {
 .main-content .price-card .price-per { display: block; font-size: 16px; color: var(--muted); margin-bottom: 10px; }
 .main-content .price-card .price-desc { font-size: 17px; line-height: 1.45; }
 @media (max-width: 1000px) { .main-content .price-grid { grid-template-columns: 1fr; max-width: 460px; margin-left: auto; margin-right: auto; } }
+
+/* ---- Reviews page: add depth, keep photos and original quote cards ---- */
+.main-content .rating-card { display: flex; flex-direction: column; align-items: center; gap: 2px; max-width: 420px; margin: 0.8em auto 1.8em; padding: 18px 20px; background: var(--cream); border: 1px solid rgba(30, 71, 54, 0.15); border-radius: 12px; box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08); font-size: 16px; }
+.main-content .rating-card .rating-score { font-family: 'Signika', sans-serif; font-size: 52px; font-weight: 700; line-height: 1; color: var(--pine); }
+.main-content .rating-card .rating-stars { font-size: 28px; letter-spacing: 3px; color: #E3A008; }
+.main-content .rating-card .rating-text { font-size: 18px; color: var(--muted); }
+.page-reviews .main-content .testimonial { box-shadow: 0 3px 10px rgba(0, 0, 0, 0.09); }
+.page-reviews img.asf-img { box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18); }
