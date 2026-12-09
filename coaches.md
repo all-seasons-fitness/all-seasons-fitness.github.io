@@ -9,11 +9,12 @@ description: "Meet Brittany and Kristina, the coaches at All Seasons Fitness in 
 image: /assets/images/coaches_community.webp
 ---
 
+<figure class="coach-photo">
 <img class="img-responsive asf-img" src="assets/images/coaches_brittany_kristina.webp" alt="Coaches Brittany and Kristina smiling in All Seasons Fitness tank tops at an outdoor class" width="1000" height="928" loading="lazy">
+<figcaption>Brittany (left) and Kristina (right)</figcaption>
+</figure>
 
 ## Brittany, Owner & Head Coach
-
-<img class="img-responsive asf-img pull-right asf-img-small" src="assets/images/brittany.webp" alt="Brittany, Owner and Head Coach of All Seasons Fitness" width="800" height="1000" loading="lazy">
 
 Hi! I'm Brittany, proud mama to two girls and a Pacific Northwest transplant from Humboldt County, CA. I've been in the fitness industry for almost 20 years, primarily in group coaching and gym management. All Seasons Fitness was born when my first daughter arrived and I realized how few options existed for parents who wanted to move their bodies without leaving their kids behind.
 
@@ -26,8 +27,6 @@ Thank you for being here!
 ---
 
 ## Kristina, Coach
-
-<img class="img-responsive asf-img pull-left asf-img-small" src="assets/images/kristina.webp" alt="Kristina, Coach at All Seasons Fitness" width="800" height="1067" loading="lazy">
 
 Hey! I'm Kristina Taiwo, born and raised in the Pacific Northwest and a lifelong athlete. I competed in track and field at the University of Washington, where I earned All-American honors and a Pac-12 title. That experience taught me a lot about what it takes to perform, but it's coaching and community that have kept me in this field ever since.
 
