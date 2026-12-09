@@ -72,12 +72,9 @@ image: /assets/images/outdoor-strength-class-dumbbells.webp
 </div>
 
 <div class="discount-callout">
-<p class="discount-title">Save 20% when you train together</p>
-<p>20% off for partners and spouses training together. Discount also available for members who bring their own dumbbells.</p>
+<p><strong>20% off</strong> for partners and spouses training together. Discount also available for members who bring their own dumbbells.</p>
 <a class="discount-link" href="mailto:Brittany@all-seasons-fitness.com">Contact Brittany for details</a>
 </div>
-
-<img class="img-responsive asf-img center-block" style="max-width: 320px; margin-top: 1.5em;" src="assets/images/dad-lifting-child-overhead-family-workout.webp" alt="Dad lifting child overhead while mom works out with dumbbells" width="800" height="1372" loading="lazy">
 
 
 ---
@@ -85,6 +82,8 @@ image: /assets/images/outdoor-strength-class-dumbbells.webp
 {% include gift-cards-evergreen.html %}
 
 ---
+
+<img class="img-responsive asf-img center-block" style="width: 100%; max-width: 420px; height: 240px; object-fit: cover; object-position: center 30%; margin: 0 auto 1.5em;" src="assets/images/dad-lifting-child-overhead-family-workout.webp" alt="Dad lifting child overhead while mom works out with dumbbells" width="800" height="1372" loading="lazy">
 
 <div class="testimonial">
 "I have been working out with Brittany at All Seasons Fitness for over 2.5 years. It is my favorite workout class I have ever done, and even better I get to bring my daughter along and show her all different types of strong women!"
