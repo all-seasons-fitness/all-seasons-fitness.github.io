@@ -1409,6 +1409,8 @@ span.quote {
     border-radius: 12px;
     box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
     padding: 20px;
+    display: flex;
+    flex-direction: column;
 }
 
 .main-content .gift-option .gift-option-title {
@@ -1426,9 +1428,16 @@ span.quote {
     color: var(--teal);
 }
 
+.main-content .gift-option .gift-option-note {
+    margin: -4px 0 10px;
+    font-size: 1em;
+    line-height: 1.4;
+    font-style: italic;
+}
+
 .main-content .gift-option .btn {
     display: table;
-    margin: 0 auto;
+    margin: auto auto 0;
 }
 
 // ---- SMALL PRINT on phones ----
