@@ -54,6 +54,10 @@ description: "New members: first class free, then one week unlimited for $20. Mo
 
 ---
 
+{% include gift-cards-evergreen.html %}
+
+---
+
 <div class="testimonial">
 "I have been working out with Brittany at All Seasons Fitness for over 2.5 years. It is my favorite workout class I have ever done, and even better I get to bring my daughter along and show her all different types of strong women!"
 <cite>Elisse V.</cite>
@@ -61,5 +65,5 @@ description: "New members: first class free, then one week unlimited for $20. Mo
 
 <div style="text-align: center; margin: 2em 0;">
 <a href="https://allseasonsfitness.pushpress.com/landing/plans/plan_d52a452e820d40/login" class="btn section-btn" target="_blank" rel="noopener noreferrer">Book Your Free Class</a>
-<p style="margin: 1em 0 0; color: #606c71; font-size: 1.6rem;">Have questions about which plan is right for you? <a href="mailto:Brittany@all-seasons-fitness.com">Email Brittany</a>.</p>
+<p class="fine-print" style="margin: 1em 0 0; color: var(--muted);">Have questions about which plan is right for you? <a href="mailto:Brittany@all-seasons-fitness.com">Email Brittany</a>.</p>
 </div>

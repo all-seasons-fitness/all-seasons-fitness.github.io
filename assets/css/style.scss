@@ -120,7 +120,7 @@ h2.project-tagline {
     color: #fff;
     opacity: 1; // Cayman theme sets opacity: 0.7 on .project-tagline — override to full white
     max-width: 90%;
-    line-height: 2.4;
+    line-height: 1.25;  // was 2.4: headline lines sat more than 2x the text size apart
     margin-top: 0;
     margin-bottom: 1.2em;
 }
@@ -267,7 +267,7 @@ body:not(.page-home) .main-content > h1:first-child {
     margin-top: 1.4em;
     margin-bottom: 0.5em;
     text-align: left;
-    font-size: 1.5em;
+    font-size: calc(1.3em + 2pt);   // heading = body text (1.3em) + 2pt
     line-height: 1.2;
 }
 
@@ -276,7 +276,7 @@ body:not(.page-home) .main-content > h1:first-child {
     color: var(--pine);
     margin-top: 1.2em;
     margin-bottom: 0.4em;
-    font-size: 1.2em;
+    font-size: calc(1.3em + 2pt);   // heading = body text (1.3em) + 2pt
 }
 
 // ---- BODY TEXT ----
@@ -343,13 +343,13 @@ body:not(.page-home) .main-content > h1:first-child {
 
 // SECONDARY — outlined pine, transparent bg, ≥44px height
 .btn.btn-alt {
-    font-size: 1.2rem;
+    font-size: 1.35rem;   // same size as .btn.section-btn
     padding: 12px 24px;
     line-height: 1.3;
     background: transparent;
     background-image: none;
     color: var(--pine);
-    font-weight: 600;
+    font-weight: 700;
     border: 2px solid var(--pine);
 }
 
@@ -554,7 +554,7 @@ div.collapse.navbar-collapse > ul.nav > li.page-scroll > ul.nav-sub-menu > li > 
 
 .footer-nav a {
     color: rgba(255, 255, 255, 0.8);
-    font-size: 1.4rem;
+    font-size: 1.5rem;
     font-weight: 600;
     letter-spacing: 0.04em;
     text-decoration: none;
@@ -576,7 +576,7 @@ div.collapse.navbar-collapse > ul.nav > li.page-scroll > ul.nav-sub-menu > li > 
     margin-top: 0;
     width: 100%;
     box-sizing: border-box;
-    font-size: 1.35rem;
+    font-size: 1.5rem;
     line-height: 2.1;
 }
 
@@ -677,7 +677,7 @@ p:has(img.asf-img.asf-img-float-center) {
         border-bottom: 2px solid rgba(255, 255, 255, 0.25);
         padding: 18px 20px;
         font-family: 'Open Sans', sans-serif;
-        font-size: 1.8em;
+        font-size: 2em;
         line-height: 1.9;
     }
     table tr:last-child td {
@@ -727,7 +727,7 @@ span.quote {
     padding: 1em 1.5em;
     margin: 1.8em 0;
     font-style: italic;
-    font-size: 1.42em;
+    font-size: 1.6em;   // same as .promo-callout text (was 1.42em, smaller than every other callout)
 }
 
 .main-content .testimonial p,
@@ -767,7 +767,7 @@ span.quote {
 // Uses .main-content .location-callout (0,2,0) to beat .main-content div (0,1,1).
 .main-content .location-callout {
     background: var(--cream);
-    color: #606c71;
+    color: var(--muted);
     border-left: 4px solid var(--teal);
     padding: 0.8em 1.5em;
     border-radius: 0 8px 8px 0;
@@ -865,7 +865,7 @@ span.quote {
 }
 
 .mc-signup-desc {
-    color: #606c71;
+    color: var(--muted);
     margin-bottom: 1.2em;
 }
 
@@ -938,10 +938,10 @@ span.quote {
     .main-content h2 {
         margin-top: 1.4em;
         margin-bottom: 0.5em;
-        font-size: 2.2em;
+        font-size: calc(2em + 2pt);   // body text is 2em here; headings = body + 2pt
     }
     .main-content h3 {
-        font-size: 1.6em;
+        font-size: calc(2em + 2pt);
     }
     .main-content p, .main-content div, .main-content ul, .main-content ol {
         font-size: 2em;
@@ -976,10 +976,10 @@ span.quote {
     .main-content h2 {
         margin-top: 1.4em;
         margin-bottom: 0.5em;
-        font-size: 2em;
+        font-size: calc(2em + 2pt);   // body text is 2em here; headings = body + 2pt
     }
     .main-content h3 {
-        font-size: 1.5em;
+        font-size: calc(2em + 2pt);
     }
     .main-content p, .main-content div, .main-content ul, .main-content ol {
         font-size: 2em;
@@ -1016,10 +1016,10 @@ span.quote {
     .main-content h2 {
         margin-top: 1.4em;
         margin-bottom: 0.5em;
-        font-size: 1.5em;
+        font-size: calc(1.6em + 2pt);   // body text is 1.6em here; headings = body + 2pt
     }
     .main-content h3 {
-        font-size: 1.4em;
+        font-size: calc(1.6em + 2pt);
     }
     .main-content p, .main-content div, .main-content ul, .main-content ol {
         font-size: 1.6em;
@@ -1169,7 +1169,7 @@ span.quote {
     }
     .main-content table th, .main-content table td {
         padding: 10px 8px;
-        font-size: 1.5em;
+        font-size: 1.6em;
         white-space: nowrap;
     }
     .main-content table td:first-child {
@@ -1263,5 +1263,131 @@ span.quote {
     }
     .navbar-nav > li {
         float: left !important;
+    }
+}
+
+// ---- GIFT CARDS (holiday banner + gift card sections) ----
+// Banner sits under the fixed nav (body already has padding-top for the nav) and above the hero.
+.holiday-banner {
+    background: var(--cream);
+    border-bottom: 3px solid var(--teal);
+    padding: 12px 16px;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px 20px;
+}
+
+.holiday-banner .holiday-banner-text {
+    margin: 0;
+    color: var(--pine);
+    font-size: 1.6rem;
+    line-height: 1.4;
+}
+
+.holiday-banner .holiday-banner-text strong {
+    font-family: 'Signika', sans-serif;
+    font-size: 1.9rem;
+    margin-right: 0.3em;
+}
+
+.holiday-banner .holiday-banner-btn {
+    margin: 0;           // global .btn margin-bottom pushed the button above center
+    padding: 10px 26px;
+    min-height: 44px;
+}
+
+@media (max-width: 600px) {
+    .holiday-banner .holiday-banner-text strong {
+        display: block;
+        margin: 0;
+    }
+}
+
+.main-content .gift-promo h2 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.main-content .gift-promo .gift-promo-desc {
+    max-width: 44em;
+    margin: 0 auto;
+    font-size: 1em;
+    line-height: 1.6;
+}
+
+.gift-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+    margin: 1.2em 0;
+}
+
+.gift-option {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    flex: 1 1 220px;
+    max-width: 300px;
+}
+
+.main-content .gift-option .gift-option-title {
+    margin: 0 0 4px;
+    font-size: 2.2rem;
+    color: var(--pine);
+}
+
+.main-content .gift-option .gift-option-price {
+    margin: 0 0 14px;
+    font-family: 'Signika', sans-serif;
+    font-weight: 700;
+    font-size: 3.4rem;
+    line-height: 1.1;
+    color: var(--teal);
+}
+
+.main-content .gift-promo .gift-promo-support {
+    margin: 0.6em 0 0;
+    font-size: 1em;
+    color: var(--pine);
+}
+
+// ---- SMALL PRINT on phones ----
+// <small> shrinks to 80% of an already-small phone body size (~13px). Match the
+// callout text size (16px) instead. Desktop/tablet already match (17.6px).
+@media screen and (max-width: 42em) {
+    .main-content small {
+        font-size: 1em;
+    }
+}
+
+// ---- HOLIDAY BANNER: clear the fixed nav ----
+// body padding-top only reserves 76px (<=1100px, compact nav is 80px tall) or 108px (>=1101px,
+// full two-row nav is 169px tall), so the nav overhangs the first pixels of the page.
+// The hero has its own top padding for this; the banner needs the offset as a margin.
+@media screen and (min-width: 768px) {
+    .holiday-banner {
+        margin-top: 4px;
+    }
+}
+
+@media screen and (min-width: 1101px) {
+    .holiday-banner {
+        margin-top: 61px;
+    }
+}
+
+// ---- FINE PRINT (notes under a section): same size as callout/small text ----
+.main-content .fine-print {
+    font-size: 1.76rem;
+}
+
+@media screen and (max-width: 42em) {
+    .main-content .fine-print {
+        font-size: 1.6rem;
     }
 }

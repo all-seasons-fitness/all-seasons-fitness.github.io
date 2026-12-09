@@ -1,0 +1,12 @@
+# Gift card settings. Gift card checkout links come from PushPress.
+#
+# Paste the direct PushPress checkout link for each gift card below.
+# While EITHER link is blank, ALL gift card UI (homepage banner and the
+# Memberships page section) is hidden, so a broken button can never go live.
+# Do NOT use the regular class pack links here.
+url_10: "https://allseasonsfitness.pushpress.com/landing/plans/plan_f0b86410ca5746/login"  # GIFT: 10 Class Pack, $185
+url_20: "https://allseasonsfitness.pushpress.com/landing/plans/plan_a2d6a47efaf24f/login"  # GIFT: 20 Class Pack, $320
+
+# The holiday banner stops showing at this moment (Dec 26, 2026, 12:00am
+# Pacific). The permanent Memberships section stays.
+holiday_promo_ends: "2026-12-26T00:00:00-08:00"
