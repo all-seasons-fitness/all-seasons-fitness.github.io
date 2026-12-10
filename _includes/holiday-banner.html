@@ -1,12 +1,12 @@
 {%- comment -%}
-  TEMPORARY holiday banner (homepage only; links to the Gift Cards section on the Memberships page). Hidden until both gift card links are set in
+  TEMPORARY holiday banner (homepage only; links to the Gift Cards section on the Memberships page). Hidden until all gift card links are set in
   _data/gift_cards.yml, and again after holiday_promo_ends. Expires at build time AND in the
   browser, so it stops even if the site is not rebuilt. To remove early: delete the include
   line in _layouts/default.html.
 {%- endcomment -%}
 {%- assign gc = site.data.gift_cards -%}
 {%- assign promo_live = false -%}
-{%- if gc.url_10 != blank and gc.url_20 != blank -%}
+{%- if gc.url_5 != blank and gc.url_10 != blank and gc.url_20 != blank -%}
   {%- assign now_s = 'now' | date: '%s' | plus: 0 -%}
   {%- assign end_s = gc.holiday_promo_ends | date: '%s' | plus: 0 -%}
   {%- if now_s < end_s -%}{%- assign promo_live = true -%}{%- endif -%}
