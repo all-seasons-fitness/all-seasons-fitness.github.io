@@ -1430,8 +1430,14 @@ span.quote {
 }
 
 .main-content .gift-option .btn {
-    display: table;
-    margin: auto auto 0;
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    margin: auto 0 0;
+    padding-left: 12px;
+    padding-right: 12px;
+    white-space: normal;
+    text-align: center;
 }
 
 // ---- SMALL PRINT on phones ----
