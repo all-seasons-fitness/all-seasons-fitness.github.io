@@ -6,7 +6,7 @@ permalink: /coaches.html
 layout: default
 html_title: "Meet the Coaches | All Seasons Fitness, Edmonds WA"
 description: "Meet Brittany and Kristina, the coaches at All Seasons Fitness in Edmonds and Mountlake Terrace, WA. Real-life perspective and energy in every class."
-image: /assets/images/coaches-and-members-community-photo.webp
+image: /assets/images/social-share-coaches.jpg
 ---
 
 <figure class="coach-photo">
@@ -27,8 +27,6 @@ Thank you for being here!
 ---
 
 ## Kristina, Coach
-
-<img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/coach-kristina-coaching-dumbbell-press.webp" alt="Coach Kristina smiling while spotting a member's dumbbell chest press, with kids playing in the background" width="768" height="1024" loading="lazy">
 
 Hey! I'm Kristina Taiwo, born and raised in the Pacific Northwest and a lifelong athlete. I competed in track and field at the University of Washington, where I earned All-American honors and a Pac-12 title. That experience taught me a lot about what it takes to perform, but it's coaching and community that have kept me in this field ever since.
 
