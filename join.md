@@ -63,7 +63,32 @@ Right now ASF has two coaches, Kristina and me. [Meet us here.](/coaches.html) A
 - **What you'll do.** I write the programming. Your job is to deliver an excellent coaching experience: adapting exercises for the people in front of you and giving real individual attention inside a group.
 - **Timeline.** I'm hiring now. If I meet the right person, I'm ready to move. I'd love to have you trained and comfortable before the summer season, and I'm willing to wait for the right person rather than hire just to fill a spot.
 
-Pay, exact class times and a start date are still being finalized. I'll walk you through all of it when we talk.
+Exact class times and a start date are still being finalized. I'll walk you through all of it when we talk.
+
+---
+
+## Pay and what comes with it
+
+Pay is tiered by class size, so you earn more as your class grows. Most of our classes run 8 to 15 people.
+
+| People in class | First 90 days | After |
+|-----------------|---------------|-------|
+| 1-4             | $25           | $30   |
+| 5-7             | $30           | $35   |
+| 8-11            | $35           | $40   |
+| 12+             | $35           | $45   |
+
+Admin and meeting time is paid at $20 per hour. Your rates increase after 90 days. This is a W-2 position, not contract work.
+
+What else comes with the role:
+
+- Your kids are welcome at class, including the ones you coach.
+- You can work out in the classes you coach, so you get paid and get your training in at the same time.
+- A free unlimited membership for you and your partner.
+- Free access to our monthly community events.
+- $15 for every new member you bring in and sign up.
+- Bonus opportunities as the business grows.
+- Room to grow: more classes, a hand in coach development, or helping lead a second community if that's something you want.
 
 ---
 
