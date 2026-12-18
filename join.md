@@ -24,7 +24,7 @@ I'm Brittany, owner and head coach at All Seasons Fitness. I'm looking for a thi
 
 <strong>A small starting commitment</strong>
 
-<small style="color: var(--muted); display: block; margin-top: 0.2em;">2 to 4 classes a week to start. Very part-time, and an employee position on our team.</small>
+<small style="color: var(--muted); display: block; margin-top: 0.2em;">2 to 4 classes a week to start, plus opportunities to sub for us. Very part-time, and an employee position on our team.</small>
 
 </div>
 
@@ -58,7 +58,7 @@ Right now ASF has two coaches, Kristina and me. [Meet us here.](/coaches.html) A
 
 - **An employee position.** This is a role on our team, not an independent coaching business operating inside ASF.
 - **Where.** Edmonds and Mountlake Terrace, to start.
-- **How much.** 2 to 4 recurring classes a week to start. There may be opportunities for more classes and occasional substitute coverage over time, but I can't promise additional hours.
+- **How much.** 2 to 4 recurring classes a week to start. There are also opportunities to sub for us, and there may be more classes over time, but I can't promise additional hours.
 - **When.** Our classes run early mornings, mid-mornings, evenings and weekends. Exact class assignments and availability are still being worked out.
 - **What you'll do.** I write the programming. Your job is to deliver an excellent coaching experience: adapting exercises for the people in front of you and giving real individual attention inside a group.
 - **Timeline.** I'm hiring now. If I meet the right person, I'm ready to move. I'd love to have you trained and comfortable before the summer season, and I'm willing to wait for the right person rather than hire just to fill a spot.
