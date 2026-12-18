@@ -85,7 +85,7 @@ What else comes with the role:
 - Your kids are welcome at class, including the ones you coach.
 - You can work out in the classes you coach, so you get paid and get your training in at the same time.
 - A free unlimited membership for you and your partner.
-- Free access to our monthly community events.
+- Discounted or free access to our monthly community events.
 - A $15 bonus anytime someone who takes a first class with you becomes a member.
 - Bonus opportunities as the business grows.
 
