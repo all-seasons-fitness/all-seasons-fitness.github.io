@@ -24,7 +24,7 @@ I'm Brittany, owner and head coach at All Seasons Fitness. I'm looking for a thi
 
 <strong>A small starting commitment</strong>
 
-<small style="color: var(--muted); display: block; margin-top: 0.2em;">2 to 4 classes a week to start, plus opportunities to sub for us. Very part-time, and an employee position on our team.</small>
+<small style="color: var(--muted); display: block; margin-top: 0.2em;">2 to 4 classes a week to start, plus opportunities to sub for us. Very part-time, and a W-2 role on our team.</small>
 
 </div>
 
@@ -56,7 +56,7 @@ Right now ASF has two coaches, Kristina and me. [Meet us here.](/coaches.html) A
 
 ### Part-Time Group Fitness & Strength Coach
 
-- **An employee position.** This is a role on our team, not an independent coaching business operating inside ASF.
+- **A W-2 role.** This is a W-2 position on our team.
 - **Where.** Edmonds and Mountlake Terrace, to start.
 - **How much.** 2 to 4 recurring classes a week to start. There are also opportunities to sub for us, and there may be more classes over time, but I can't promise additional hours.
 - **When.** Our classes run early mornings, mid-mornings, evenings and weekends. Exact class assignments and availability are still being worked out.
