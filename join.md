@@ -9,7 +9,7 @@ description: "All Seasons Fitness is hiring a part-time group strength coach in 
 image: /assets/images/social-share-coaches.jpg
 ---
 
-I'm Brittany, owner and head coach at All Seasons Fitness. In 2027 I'm looking for a third coach to join Kristina and me: someone we can build a long-term relationship with, and who can grow alongside us. This page is my honest picture of the role, the people you'd coach, and what working here is like, so you can decide whether it sounds like you.
+I'm Brittany, owner and head coach at All Seasons Fitness. I'm looking for a third coach to join Kristina and me: someone we can build a long-term relationship with, and who can grow alongside us. This page is my honest picture of the role, the people you'd coach, and what working here is like, so you can decide whether it sounds like you.
 
 <figure class="coach-photo">
 <img class="img-responsive asf-img" src="assets/images/coaches-and-members-community-photo.webp" alt="Two All Seasons Fitness coaches in front of a group of smiling members and children seated on bleachers after an outdoor class" width="1000" height="750" loading="lazy">
@@ -24,7 +24,7 @@ I'm Brittany, owner and head coach at All Seasons Fitness. In 2027 I'm looking f
 
 <strong>A small starting commitment</strong>
 
-<small style="color: var(--muted); display: block; margin-top: 0.2em;">About two classes a week, about 60 minutes each. Part-time, and an employee position on our team.</small>
+<small style="color: var(--muted); display: block; margin-top: 0.2em;">2 to 4 classes a week to start. Very part-time, and an employee position on our team.</small>
 
 </div>
 
@@ -58,10 +58,10 @@ Right now ASF has two coaches, Kristina and me. [Meet us here.](/coaches.html) A
 
 - **An employee position.** This is a role on our team, not an independent coaching business operating inside ASF.
 - **Where.** Edmonds and Mountlake Terrace, to start.
-- **How much.** About two recurring classes a week, about 60 minutes each. There may be opportunities for more classes and occasional substitute coverage over time, but I can't promise additional hours.
+- **How much.** 2 to 4 recurring classes a week to start. There may be opportunities for more classes and occasional substitute coverage over time, but I can't promise additional hours.
 - **When.** Our classes run early mornings, mid-mornings, evenings and weekends. Exact class assignments and availability are still being worked out.
 - **What you'll do.** I write the programming. Your job is to deliver an excellent coaching experience: adapting exercises for the people in front of you and giving real individual attention inside a group.
-- **Timeline.** I'm recruiting in the first half of 2027, and I'd love to have you trained and comfortable before the summer season. I'm willing to wait for the right person rather than hire someone just to meet a deadline.
+- **Timeline.** I'm hiring now. If I meet the right person, I'm ready to move. I'd love to have you trained and comfortable before the summer season, and I'm willing to wait for the right person rather than hire just to fill a spot.
 
 Pay, exact class times and a start date are still being finalized. I'll walk you through all of it when we talk.
 
