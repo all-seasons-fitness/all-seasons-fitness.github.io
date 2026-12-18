@@ -153,6 +153,5 @@ If someone came to mind while you were reading, please send this page their way.
 
 <div style="text-align: center; margin: 1.5em 0;">
 <a href="sms:?&body=I%20thought%20of%20you%20for%20this%3A%20https%3A%2F%2Fall-seasons-fitness.com%2Fjoin.html" class="btn btn-alt">Text It to a Friend</a>
-<a href="mailto:?subject=Coaching%20job%20at%20All%20Seasons%20Fitness&amp;body=I%20thought%20of%20you%20for%20this%3A%20https%3A%2F%2Fall-seasons-fitness.com%2Fjoin.html" class="btn btn-alt">Email It</a>
 <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fall-seasons-fitness.com%2Fjoin.html" class="btn btn-alt" target="_blank" rel="noopener noreferrer">Share on Facebook</a>
 </div>
