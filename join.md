@@ -71,8 +71,8 @@ Exact class times and a start date are still being finalized. I'll walk you thro
 
 Pay is tiered by class size, so you earn more as your class grows. Most of our classes run 8 to 15 people.
 
-| People in class | First 90 days | After |
-|-----------------|---------------|-------|
+| People in class | Per class, first 90 days | Per class, after |
+|-----------------|--------------------------|------------------|
 | 1-4             | $25           | $30   |
 | 5-7             | $30           | $35   |
 | 8-11            | $35           | $40   |
@@ -88,7 +88,6 @@ What else comes with the role:
 - Free access to our monthly community events.
 - $15 for every new member you bring in and sign up.
 - Bonus opportunities as the business grows.
-- Room to grow: more classes, a hand in coach development, or helping lead a second community if that's something you want.
 
 ---
 
