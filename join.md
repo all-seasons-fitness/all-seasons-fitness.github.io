@@ -58,7 +58,7 @@ Right now ASF has two coaches, Kristina and me. [Meet us here.](/coaches.html) A
 
 - **A W-2 role.** This is a W-2 position on our team.
 - **Where.** Edmonds and Mountlake Terrace, to start.
-- **How much.** 2 to 4 recurring classes a week to start. There are also opportunities to sub for us, and there may be more classes over time, but I can't promise additional hours.
+- **How much.** 2 to 4 recurring classes a week to start. There are also opportunities to sub for us, and this will likely increase with time as our schedule grows and expands.
 - **When.** Our classes run early mornings, mid-mornings, evenings and weekends. Exact class assignments and availability are still being worked out.
 - **What you'll do.** I write the programming. Your job is to deliver an excellent coaching experience: adapting exercises for the people in front of you and giving real individual attention inside a group.
 - **Timeline.** I'm hiring now. If I meet the right person, I'm ready to move. I'd love to have you trained and comfortable before the summer season, and I'm willing to wait for the right person rather than hire just to fill a spot.
