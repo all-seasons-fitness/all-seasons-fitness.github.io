@@ -20,6 +20,14 @@ I'm Brittany, owner and head coach at All Seasons Fitness. In 2027 I'm looking f
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSfOFTOtxW9_Ihj1he_VqKy37r4RIorcKih8ncic_5zqyjQgwQ/viewform" class="btn section-btn" target="_blank" rel="noopener noreferrer">Apply to Coach at ASF</a>
 </div>
 
+<div class="promo-callout">
+
+<strong>A small starting commitment</strong>
+
+<small style="color: var(--muted); display: block; margin-top: 0.2em;">About two classes a week, about 60 minutes each. Part-time, and an employee position on our team.</small>
+
+</div>
+
 ---
 
 ## Who We Are
@@ -31,6 +39,16 @@ Our community is welcoming, supportive, encouraging and built on relationships. 
 Many of our members are busy adults balancing careers, relationships, family and everything else life asks of them. They come with a wide range of fitness experience, abilities and goals. Kids are welcome in class too, so the room can be a little lively. What we want for everyone is the same: to become stronger, more confident, more capable and more consistent in every season of life.
 
 Right now ASF has two coaches, Kristina and me. [Meet us here.](/coaches.html) And if you want to see how our workouts are built, [here's how the programming works](/workouts.html).
+
+---
+
+## How ASF Is Different From a Big Commercial Gym
+
+- **You know everyone's name.** Our classes are small, and you coach the same community week after week. You're not a face in a rotation.
+- **The programming is written for you.** I plan the workouts. You bring the coaching: reading the room, adapting for each person and making everyone feel seen.
+- **It's a real relationship business.** Members are neighbors. We celebrate their wins, notice when they're missing and care how their week is going.
+- **The setting changes with the seasons.** Indoors at the Masonic Center in Edmonds during the school year, outdoors in Mountlake Terrace parks in the summer.
+- **Kids are welcome.** It's a family-friendly room, which makes it a little lively and a lot of fun.
 
 ---
 
@@ -115,9 +133,10 @@ These are possibilities, not promised positions or timelines. We're building som
 
 ## What Happens After You Apply
 
-1. **I read your application myself.** Every one.
+1. **I read your application myself.** Every one. I can't promise a conversation to everyone who applies, but I will read yours.
 2. **If it looks like a fit, I'll reach out for a conversation.**
 3. **Before any offer, you'll take some classes with us for a week or so, then coach one (paid),** so we both get to see how it feels.
+4. **I'll also check references** before an offer is made.
 
 <div style="text-align: center; margin: 1.5em 0;">
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSfOFTOtxW9_Ihj1he_VqKy37r4RIorcKih8ncic_5zqyjQgwQ/viewform" class="btn section-btn" target="_blank" rel="noopener noreferrer">Apply to Coach at ASF</a>
@@ -125,3 +144,15 @@ These are possibilities, not promised positions or timelines. We're building som
 </div>
 
 The application takes about five minutes.
+
+---
+
+## Know Someone Who'd Be Great?
+
+If someone came to mind while you were reading, please send this page their way. A great coach is often someone's friend, former teammate or favorite instructor.
+
+<div style="text-align: center; margin: 1.5em 0;">
+<a href="sms:?&body=I%20thought%20of%20you%20for%20this%3A%20https%3A%2F%2Fall-seasons-fitness.com%2Fjoin.html" class="btn btn-alt">Text It to a Friend</a>
+<a href="mailto:?subject=Coaching%20job%20at%20All%20Seasons%20Fitness&amp;body=I%20thought%20of%20you%20for%20this%3A%20https%3A%2F%2Fall-seasons-fitness.com%2Fjoin.html" class="btn btn-alt">Email It</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fall-seasons-fitness.com%2Fjoin.html" class="btn btn-alt" target="_blank" rel="noopener noreferrer">Share on Facebook</a>
+</div>
