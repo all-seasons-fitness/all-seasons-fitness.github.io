@@ -86,7 +86,7 @@ What else comes with the role:
 - You can work out in the classes you coach, so you get paid and get your training in at the same time.
 - A free unlimited membership for you and your partner.
 - Free access to our monthly community events.
-- $15 for every new member you bring in and sign up.
+- A $15 bonus anytime someone who takes a first class with you becomes a member.
 - Bonus opportunities as the business grows.
 
 ---
