@@ -78,7 +78,7 @@ Pay is tiered by class size, so you earn more as your class grows. Most of our c
 | 8-11            | $35           | $40   |
 | 12+             | $35           | $45   |
 
-Admin and meeting time is paid at $20 per hour. Your rates increase after 90 days. This is a W-2 position, not contract work.
+Admin and meeting time is paid at $20 per hour. This is a W-2 position, not contract work.
 
 What else comes with the role:
 
