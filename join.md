@@ -143,7 +143,7 @@ These are possibilities, not promised positions or timelines. We're building som
 <a href="/coaches.html" class="btn btn-alt">Meet the Coaches</a>
 </div>
 
-The application takes about five minutes.
+The application takes about ten minutes.
 
 ---
 
