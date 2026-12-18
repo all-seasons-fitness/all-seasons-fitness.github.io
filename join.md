@@ -98,14 +98,14 @@ I would rather develop a coach with great people skills, strong character and a 
 - **Reliable and dependable.** When you say you'll be there, you're there.
 - **Professional, organized and proactive.** You notice what needs doing and handle it.
 - **Warm and genuinely curious about people.** You learn names, stories and what's going on in someone's week.
-- **Good at reading a room.** You can tell who needs a challenge today and who needs a different day.
+- **Good at reading a room.** You can tell who needs a challenge today and who needs a different option.
 - **Confident leading a group without needing to be the center of attention.**
 - **Humble and open to feedback.** You're self-aware and always learning.
 - **A clear, professional communicator** with members and with the team.
 - **Invested in the whole business and the whole coaching team,** not only your own classes.
-- **Interested in building long-term relationships** with our members.
+- **Interested in building long-term relationships** with our members and coaches.
 
-Most of all, I'm looking for someone I can trust to represent ASF and deliver a great experience even when I'm not in the room. I hope to work with a teammate who makes things easier for everyone, rather than someone who needs constant reminders or supervision.
+Most of all, I'm looking for someone I can trust to represent ASF, deliver a great experience, and do so independently. I don't have the time or the interest to micromanage everything you do. I hope to work with a teammate who makes things easier for everyone, rather than someone who needs constant reminders or supervision.
 
 ---
 
@@ -157,10 +157,8 @@ These are possibilities, not promised positions or timelines. We're building som
 
 ## What Happens After You Apply
 
-1. **I read your application myself.** Every one. I can't promise a conversation to everyone who applies, but I will read yours.
-2. **If it looks like a fit, I'll reach out for a conversation.**
-3. **Before any offer, you'll take some classes with us for a week or so, then coach one (paid),** so we both get to see how it feels.
-4. **I'll also check references** before an offer is made.
+1. **If it looks like a fit, I'll reach out for a conversation.**
+2. **Before any offer, you'll take some classes with us for a week or so, then coach one (paid),** so we both get to see how it feels. I'll also check references before an offer is made.
 
 <div style="text-align: center; margin: 1.5em 0;">
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSfOFTOtxW9_Ihj1he_VqKy37r4RIorcKih8ncic_5zqyjQgwQ/viewform" class="btn section-btn" target="_blank" rel="noopener noreferrer">Apply to Coach at ASF</a>
