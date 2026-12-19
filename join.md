@@ -52,40 +52,6 @@ Right now ASF has two coaches, Kristina and me. [Meet us here.](/coaches.html) A
 
 ---
 
-## The Role
-
-### Part-Time Group Fitness & Strength Coach
-
-- **A W-2 role.** This is a W-2 position on our team.
-- **Where.** Edmonds and Mountlake Terrace.
-- **How much.** 2 to 4 recurring classes a week to start. There are also opportunities to sub for us, and this will likely increase with time as our schedule grows and expands.
-- **When.** Our classes run early mornings, mid-mornings, evenings and weekends. Your exact schedule will be worked out with the team based on your availability.
-- **Timeline.** We're hiring now. If we meet the right person, we're ready to move. We'd love to have you trained and comfortable before the summer season, and we're willing to wait for the right person rather than hire just to fill a spot.
-
-## Pay and what comes with it
-
-Pay is tiered by class size, so you earn more as your class grows. Most of our classes run 8 to 15 people.
-
-| People in class | Per class, first 90 days | Per class, after |
-|-----------------|--------------------------|------------------|
-| 1-4             | $25           | $30   |
-| 5-7             | $30           | $35   |
-| 8-11            | $35           | $40   |
-| 12+             | $35           | $45   |
-
-Admin and meeting time is paid at $20 per hour. This is a W-2 position, not contract work.
-
-What else comes with the role:
-
-- Your kids are welcome at class, including the ones you coach.
-- You can work out in the classes you coach, so you get paid and get your training in at the same time.
-- A free unlimited membership for you and your partner.
-- Discounted or free access to our monthly community events.
-- A $15 bonus anytime someone who takes a first class with you becomes a member.
-- Bonus opportunities as the business grows.
-
----
-
 ## Who Thrives Here
 
 I would rather develop a coach with great people skills, strong character and a real desire to learn than hire an impressive résumé that isn't the right fit. The person I'm picturing is:
@@ -136,6 +102,42 @@ These are examples, not requirements. I'm looking at your skills, maturity, avai
 
 ---
 
+## The Role
+
+### Part-Time Group Fitness & Strength Coach
+
+- **A W-2 role.** This is a W-2 position on our team.
+- **Where.** Edmonds and Mountlake Terrace.
+- **How much.** 2 to 4 recurring classes a week to start. There are also opportunities to sub for us, and this will likely increase with time as our schedule grows and expands.
+- **When.** Our classes run early mornings, mid-mornings, evenings and weekends. Your exact schedule will be worked out with the team based on your availability.
+- **Timeline.** We're hiring now. If we meet the right person, we're ready to move. We'd love to have you trained and comfortable before the summer season, and we're willing to wait for the right person rather than hire just to fill a spot.
+
+---
+
+## Pay and what comes with it
+
+Pay is tiered by class size, so you earn more as your class grows. Most of our classes run 8 to 15 people.
+
+| People in class | Per class, first 90 days | Per class, after |
+|-----------------|--------------------------|------------------|
+| 1-4             | $25           | $30   |
+| 5-7             | $30           | $35   |
+| 8-11            | $35           | $40   |
+| 12+             | $35           | $45   |
+
+Admin and meeting time is paid at $20 per hour. This is a W-2 position, not contract work.
+
+What else comes with the role:
+
+- Your kids are welcome at class, including the ones you coach.
+- You can work out in the classes you coach, so you get paid and get your training in at the same time.
+- A free unlimited membership for you and your partner.
+- Discounted or free access to our monthly community events.
+- A $15 bonus anytime someone who takes a first class with you becomes a member.
+- Bonus opportunities as the business grows.
+
+---
+
 ## Where This Could Go
 
 ASF is growing, and I'd like to eventually bring our model to other local communities. For the right person, this role could grow into:
@@ -159,7 +161,6 @@ These are possibilities, not promised positions or timelines. We're building som
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSfOFTOtxW9_Ihj1he_VqKy37r4RIorcKih8ncic_5zqyjQgwQ/viewform" class="btn section-btn" target="_blank" rel="noopener noreferrer">Apply to Coach at ASF</a>
 <a href="/coaches.html" class="btn btn-alt">Meet the Coaches</a>
 </div>
-
 
 ---
 
