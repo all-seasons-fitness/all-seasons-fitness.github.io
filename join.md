@@ -32,7 +32,7 @@ image: /assets/images/social-share-coaches.jpg
 
 ## Who We Are
 
-All Seasons Fitness is an independently owned, growing small-group strength and conditioning business serving Edmonds and Mountlake Terrace. We offer challenging, thoughtful and accessible workouts built around dumbbells, bands and functional strength training. We train indoors during the colder months and outdoors in the summer.
+All Seasons Fitness is an independently owned small-group strength and conditioning business serving Edmonds and Mountlake Terrace. We offer challenging, thoughtful and accessible workouts built around dumbbells, bands and functional strength training. We train indoors during the colder months and outdoors in the summer.
 
 Our community is welcoming, supportive, encouraging and built on relationships. We take fitness seriously without taking ourselves too seriously.
 
@@ -48,7 +48,7 @@ Right now ASF has two coaches, Kristina and me. [Meet us here.](/coaches.html) A
 - **The programming is written for you.** I plan the workouts. You bring the coaching: reading the room, adapting for each person and making everyone feel seen.
 - **It's a real relationship business.** Members are neighbors. We celebrate their wins, notice when they're missing and care how their week is going.
 - **The setting changes with the seasons.** Indoors at the Masonic Center in Edmonds during the school year, outdoors in Mountlake Terrace parks in the summer.
-- **Kids are welcome.** It's a family-friendly room, which makes it a little lively and a lot of fun.
+- **Kids are welcome.** It's a family-friendly room, which makes it fun, ever changing and slightly unpredictable as well. You don't need to be a parent to join us, but you do need to like kids!
 
 ---
 
@@ -57,15 +57,10 @@ Right now ASF has two coaches, Kristina and me. [Meet us here.](/coaches.html) A
 ### Part-Time Group Fitness & Strength Coach
 
 - **A W-2 role.** This is a W-2 position on our team.
-- **Where.** Edmonds and Mountlake Terrace, to start.
+- **Where.** Edmonds and Mountlake Terrace.
 - **How much.** 2 to 4 recurring classes a week to start. There are also opportunities to sub for us, and this will likely increase with time as our schedule grows and expands.
-- **When.** Our classes run early mornings, mid-mornings, evenings and weekends. Exact class assignments and availability are still being worked out.
-- **What you'll do.** I write the programming. Your job is to deliver an excellent coaching experience: adapting exercises for the people in front of you and giving real individual attention inside a group.
-- **Timeline.** I'm hiring now. If I meet the right person, I'm ready to move. I'd love to have you trained and comfortable before the summer season, and I'm willing to wait for the right person rather than hire just to fill a spot.
-
-Exact class times and a start date are still being finalized. I'll walk you through all of it when we talk.
-
----
+- **When.** Our classes run early mornings, mid-mornings, evenings and weekends. Your exact schedule will be worked out with the team based on your availability.
+- **Timeline.** We're hiring now. If we meet the right person, we're ready to move. We'd love to have you trained and comfortable before the summer season, and we're willing to wait for the right person rather than hire just to fill a spot.
 
 ## Pay and what comes with it
 
