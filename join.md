@@ -48,7 +48,7 @@ Right now ASF has two coaches, Kristina and me. Curious how our workouts are bui
 - **You don't have to write workouts.** We handle the programming, so you can focus on coaching.
 - **It's a real relationship business.** We celebrate our members' wins, notice when they're missing and care how their week is going.
 - **The setting changes with the seasons.** Indoors at the Masonic Center in Edmonds during the school year, outdoors in Mountlake Terrace parks in the summer.
-- **Kids are welcome.** It's a family-friendly room, which makes it fun, ever changing and slightly unpredictable as well. You don't need to be a parent to join us, but if you don't like kids, this likely isn't your dream gig.
+- **Kids are welcome.** It's a family-friendly room, which makes it fun, ever changing and slightly unpredictable as well.
 
 ---
 
