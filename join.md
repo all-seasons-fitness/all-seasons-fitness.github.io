@@ -107,16 +107,7 @@ These are examples, not requirements. We're looking at your skills, maturity, av
 
 ## Pay and what comes with it
 
-Pay is tiered by class size, so you earn more as your class grows. Most of our classes run 8 to 15 people.
-
-| People in class | Per class, first 90 days | Per class, after |
-|-----------------|--------------------------|------------------|
-| 1-4             | $25           | $30   |
-| 5-7             | $30           | $35   |
-| 8-11            | $35           | $40   |
-| 12+             | $35           | $45   |
-
-Admin and meeting time is paid at $20 per hour. This is a W-2 position, not contract work.
+Pay is per class and tiered by class size, so you earn more as your class grows, with a raise after 90 days. Most of our classes run 8 to 15 people. This is a W-2 position, not contract work.
 
 What else comes with the role:
 
