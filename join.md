@@ -22,9 +22,9 @@ image: /assets/images/social-share-coaches.jpg
 
 <div class="promo-callout">
 
-<strong>A small starting commitment</strong>
+<strong>Starting Hours</strong>
 
-<small style="color: var(--muted); display: block; margin-top: 0.2em;">2 to 4 classes a week to start, plus opportunities to sub for us. Very part-time, and a W-2 role on our team.</small>
+<small style="color: var(--muted); display: block; margin-top: 0.2em;">2 to 4 classes a week to start, with opportunities to sub and grow.</small>
 
 </div>
 
