@@ -24,7 +24,7 @@ image: /assets/images/social-share-coaches.jpg
 
 <strong>Starting Hours</strong>
 
-<small style="color: var(--muted); display: block; margin-top: 0.2em;">2 to 4 classes a week to start, with opportunities to sub and grow.</small>
+<small style="color: var(--muted); display: block; margin-top: 0.2em;">Approximately two recurring classes a week to start, plus occasional coverage and opportunities to take on additional classes as ASF grows.</small>
 
 </div>
 
@@ -63,7 +63,7 @@ We would rather develop a coach with great people skills, strong character and a
 - **A clear communicator** with members and with the team.
 - **Invested in the whole business and team,** not only your own classes, and in long-term relationships with our members and coaches.
 
-Most of all, we're looking for someone we can trust to represent ASF, deliver a great experience, and do so independently. We have high standards, but no desire to micromanage you while you work. Kristina and I know what needs to get handled and we get it done, and we hope to work with a teammate who does the same: someone who makes things easier for everyone and doesn't need constant reminders or supervision.
+Most of all, we're looking for someone we can trust to independently deliver an exceptional ASF experience. We value teammates who take ownership, communicate clearly, notice what needs to be done and follow through.
 
 ---
 
@@ -99,7 +99,7 @@ These are examples, not requirements. We're looking at your skills, maturity, av
 ### Part-Time Group Fitness & Strength Coach
 
 - **Where.** Edmonds and Mountlake Terrace.
-- **Hours.** 2 to 4 recurring classes a week to start. There are also opportunities to sub for us, and this will likely increase with time as our schedule grows and expands.
+- **Hours.** Approximately two recurring classes a week to start, plus occasional coverage and opportunities to take on additional classes as ASF grows.
 - **When.** Our classes run early mornings, mid-mornings, evenings and weekends. Your exact schedule will be worked out with the team based on your availability.
 - **Timeline.** We're hiring now, and we're ready to move when we meet the right person. We'd love to have you trained and comfortable before the summer season, but we won't hire just to fill a spot.
 
@@ -107,7 +107,7 @@ These are examples, not requirements. We're looking at your skills, maturity, av
 
 ## Pay and what comes with it
 
-Pay is per class and tiered by class size, so you earn more as your class grows, with a raise after 90 days. Most of our classes run 8 to 15 people. This is a W-2 position, not contract work.
+Pay is per class and tiered by class size, so you earn more as your class grows, with a raise after 90 days. Most of our classes run 8 to 12 people. This is a W-2 position, not contract work.
 
 What else comes with the role:
 
