@@ -9,7 +9,7 @@ description: "All Seasons Fitness is hiring a part-time group strength coach in 
 image: /assets/images/social-share-coaches.jpg
 ---
 
-I'm Brittany, owner and head coach at All Seasons Fitness. I'm looking for a third coach to join Kristina and me: someone we can build a long-term relationship with, and who can grow alongside us. This page is my honest picture of the role, the people you'd coach, and what working here is like, so you can decide whether it sounds like you.
+**We're hiring!** We're looking for a third coach to join Kristina and me: someone we can build a long-term relationship with, and who can grow alongside us. Hiring Kristina was one of the best decisions I've made for ASF, and I'm looking for one more unicorn hire to round out our team!
 
 <figure class="coach-photo">
 <img class="img-responsive asf-img" src="assets/images/coaches-and-members-community-photo.webp" alt="Two All Seasons Fitness coaches in front of a group of smiling members and children seated on bleachers after an outdoor class" width="1000" height="750" loading="lazy">
