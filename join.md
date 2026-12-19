@@ -32,20 +32,20 @@ image: /assets/images/social-share-coaches.jpg
 
 ## Who We Are
 
-All Seasons Fitness is an independently owned small-group strength and conditioning business serving Edmonds and Mountlake Terrace. We offer challenging, thoughtful and accessible workouts built around dumbbells, bands and functional strength training. We train indoors during the colder months and outdoors in the summer.
+All Seasons Fitness is an independently owned small-group strength and conditioning business serving Edmonds and Mountlake Terrace. We offer challenging, thoughtful and accessible workouts built around dumbbells, bands and functional strength training.
 
 Our community is welcoming, supportive, encouraging and built on relationships. We take fitness seriously without taking ourselves too seriously.
 
-Many of our members are busy adults balancing careers, relationships, family and everything else life asks of them. They come with a wide range of fitness experience, abilities and goals. Kids are welcome in class too, so the room can be a little lively. What we want for everyone is the same: to become stronger, more confident, more capable and more consistent in every season of life.
+Many of our members are busy adults balancing careers, relationships, family and everything else life asks of them. They come with a wide range of fitness experience, abilities and goals. What we want for everyone is the same: to become stronger, more confident, more capable and more consistent in every season of life.
 
-Right now ASF has two coaches, Kristina and me. [Meet us here.](/coaches.html) And if you want to see how our workouts are built, [here's how the programming works](/workouts.html).
+Right now ASF has two coaches, Kristina and me. Curious how our workouts are built? [Here's how the programming works](/workouts.html).
 
 ---
 
 ## How ASF Is Different From a Big Commercial Gym
 
 - **You know everyone's name.** Our classes are small, and you coach the same community week after week. You're not a face in a rotation.
-- **The programming is written for you.** I plan the workouts. You bring the coaching: reading the room, adapting for each person and making everyone feel seen.
+- **The programming is written for you.** You bring the coaching: reading the room, adapting for each person and making everyone feel seen.
 - **It's a real relationship business.** Members are neighbors. We celebrate their wins, notice when they're missing and care how their week is going.
 - **The setting changes with the seasons.** Indoors at the Masonic Center in Edmonds during the school year, outdoors in Mountlake Terrace parks in the summer.
 - **Kids are welcome.** It's a family-friendly room, which makes it fun, ever changing and slightly unpredictable as well. You don't need to be a parent to join us, but you do need to like kids!
@@ -54,7 +54,7 @@ Right now ASF has two coaches, Kristina and me. [Meet us here.](/coaches.html) A
 
 ## Who Thrives Here
 
-I would rather develop a coach with great people skills, strong character and a real desire to learn than hire an impressive résumé that isn't the right fit. The person I'm picturing is:
+We would rather develop a coach with great people skills, strong character and a real desire to learn than hire an impressive résumé that isn't the right fit. The person we're picturing is:
 
 - **Reliable and dependable.** When you say you'll be there, you're there.
 - **Professional, organized and proactive.** You notice what needs doing and handle it.
@@ -66,7 +66,7 @@ I would rather develop a coach with great people skills, strong character and a 
 - **Invested in the whole business and the whole coaching team,** not only your own classes.
 - **Interested in building long-term relationships** with our members and coaches.
 
-Most of all, I'm looking for someone I can trust to represent ASF, deliver a great experience, and do so independently. I don't have the time or the interest to micromanage everything you do. I hope to work with a teammate who makes things easier for everyone, rather than someone who needs constant reminders or supervision.
+Most of all, we're looking for someone we can trust to represent ASF, deliver a great experience, and do so independently. We don't have the time or the interest to micromanage everything you do. We hope to work with a teammate who makes things easier for everyone, rather than someone who needs constant reminders or supervision.
 
 ---
 
@@ -77,13 +77,9 @@ Most of all, I'm looking for someone I can trust to represent ASF, deliver a gre
 The right coach for us:
 
 - Understands strength training and values proper movement, technique, progression and safety.
-- Can coach a group while still making each person feel seen.
-- Knows when to challenge someone and when to modify.
-- Is comfortable coaching people of different fitness levels and backgrounds.
 - Brings positive energy without relying on shouting, intimidation or excessive hype.
 - Knows that coaching is about more than demonstrating exercises and running a timer.
-- Values consistency, confidence, belonging and long-term health.
-- Is willing to learn ASF's coaching standards and deliver our programming consistently, while bringing their own personality to class.
+- Is willing to learn ASF's coaching standards while bringing their own personality to class.
 
 ---
 
@@ -96,9 +92,8 @@ You might be:
 - Someone who stepped away from a previous career or coaching role and wants fulfilling part-time work.
 - A passionate strength-training enthusiast who has thought about becoming a coach and is willing to pursue the education and qualifications it takes.
 - A coach who loves building relationships and community more than selling memberships or growing a personal brand.
-- Someone looking for a long-term opportunity that can grow gradually, without a big time commitment up front.
 
-These are examples, not requirements. I'm looking at your skills, maturity, availability, character and how well you connect with our members. Everyone who fits that picture is welcome to apply, whatever your age, gender or family situation. Credential requirements are still being finalized, so if you're newer to coaching, apply anyway and we'll talk about what that path could look like.
+These are examples, not requirements. We're looking at your skills, maturity, availability, character and how well you connect with our members. Everyone who fits that picture is welcome to apply, whatever your age, gender or family situation. Credential requirements are still being finalized, so if you're newer to coaching, apply anyway and we'll talk about what that path could look like.
 
 ---
 
@@ -106,11 +101,10 @@ These are examples, not requirements. I'm looking at your skills, maturity, avai
 
 ### Part-Time Group Fitness & Strength Coach
 
-- **A W-2 role.** This is a W-2 position on our team.
 - **Where.** Edmonds and Mountlake Terrace.
 - **How much.** 2 to 4 recurring classes a week to start. There are also opportunities to sub for us, and this will likely increase with time as our schedule grows and expands.
 - **When.** Our classes run early mornings, mid-mornings, evenings and weekends. Your exact schedule will be worked out with the team based on your availability.
-- **Timeline.** We're hiring now. If we meet the right person, we're ready to move. We'd love to have you trained and comfortable before the summer season, and we're willing to wait for the right person rather than hire just to fill a spot.
+- **Timeline.** We're hiring now, and we're ready to move when we meet the right person. We'd love to have you trained and comfortable before the summer season, but we won't hire just to fill a spot.
 
 ---
 
@@ -134,13 +128,12 @@ What else comes with the role:
 - A free unlimited membership for you and your partner.
 - Discounted or free access to our monthly community events.
 - A $15 bonus anytime someone who takes a first class with you becomes a member.
-- Bonus opportunities as the business grows.
 
 ---
 
 ## Where This Could Go
 
-ASF is growing, and I'd like to eventually bring our model to other local communities. For the right person, this role could grow into:
+ASF is growing, and we'd like to eventually bring our model to other local communities. For the right person, this role could grow into:
 
 - Additional recurring classes
 - More coaching responsibility
@@ -148,14 +141,14 @@ ASF is growing, and I'd like to eventually bring our model to other local commun
 - Helping establish ASF in another community
 - Eventually, a leadership role
 
-These are possibilities, not promised positions or timelines. We're building something meaningful, and I'd love to find someone who's excited to grow alongside us.
+These are possibilities, not promised positions or timelines. We're building something meaningful, and we'd love to find someone who's excited to grow alongside us.
 
 ---
 
 ## What Happens After You Apply
 
-1. **If it looks like a fit, I'll reach out for a conversation.**
-2. **Before any offer, you'll take some classes with us for a week or so, then coach one (paid),** so we both get to see how it feels. I'll also check references before an offer is made.
+1. **If it looks like a fit, we'll reach out for a conversation.**
+2. **Before any offer, you'll take some classes with us for a week or so, then coach one (paid),** so we both get to see how it feels. We'll also check references before an offer is made.
 
 <div style="text-align: center; margin: 1.5em 0;">
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSfOFTOtxW9_Ihj1he_VqKy37r4RIorcKih8ncic_5zqyjQgwQ/viewform" class="btn section-btn" target="_blank" rel="noopener noreferrer">Apply to Coach at ASF</a>
