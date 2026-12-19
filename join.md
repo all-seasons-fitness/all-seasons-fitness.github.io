@@ -45,28 +45,25 @@ Right now ASF has two coaches, Kristina and me. Curious how our workouts are bui
 ## How ASF Is Different From a Big Commercial Gym
 
 - **You know everyone's name.** Our classes are small, and you coach the same community week after week. You're not a face in a rotation.
-- **The programming is written for you.** You bring the coaching: reading the room, adapting for each person and making everyone feel seen.
-- **It's a real relationship business.** Members are neighbors. We celebrate their wins, notice when they're missing and care how their week is going.
+- **You don't have to write workouts.** We handle the programming, so you can focus on coaching.
+- **It's a real relationship business.** We celebrate their wins, notice when they're missing and care how their week is going.
 - **The setting changes with the seasons.** Indoors at the Masonic Center in Edmonds during the school year, outdoors in Mountlake Terrace parks in the summer.
-- **Kids are welcome.** It's a family-friendly room, which makes it fun, ever changing and slightly unpredictable as well. You don't need to be a parent to join us, but you do need to like kids!
+- **Kids are welcome.** It's a family-friendly room, which makes it fun, ever changing and slightly unpredictable as well. You don't need to be a parent to join us, but if you don't like kids, this isn't your gym.
 
 ---
 
-## Who Thrives Here
+## Who We're Looking For
 
 We would rather develop a coach with great people skills, strong character and a real desire to learn than hire an impressive résumé that isn't the right fit. The person we're picturing is:
 
 - **Reliable and dependable.** When you say you'll be there, you're there.
 - **Professional, organized and proactive.** You notice what needs doing and handle it.
-- **Warm and genuinely curious about people.** You learn names, stories and what's going on in someone's week.
-- **Good at reading a room.** You can tell who needs a challenge today and who needs a different option.
-- **Confident leading a group without needing to be the center of attention.**
-- **Humble and open to feedback.** You're self-aware and always learning.
-- **A clear, professional communicator** with members and with the team.
-- **Invested in the whole business and the whole coaching team,** not only your own classes.
-- **Interested in building long-term relationships** with our members and coaches.
+- **Warm, curious about people and good at reading a room.** You learn names and stories, and you can tell who needs a challenge today and who needs a different option.
+- **Confident without needing the spotlight, and humble.** You lead a group well, welcome feedback and keep learning.
+- **A clear communicator** with members and with the team.
+- **Invested in the whole business and team,** not only your own classes, and in long-term relationships with our members and coaches.
 
-Most of all, we're looking for someone we can trust to represent ASF, deliver a great experience, and do so independently. We don't have the time or the interest to micromanage everything you do. We hope to work with a teammate who makes things easier for everyone, rather than someone who needs constant reminders or supervision.
+Most of all, we're looking for someone we can trust to represent ASF, deliver a great experience, and do so independently. We have high standards, but no desire to micromanage you while you work. Kristina and I know what needs to get handled and we get it done, and we hope to work with a teammate who does the same: someone who makes things easier for everyone and doesn't need constant reminders or supervision.
 
 ---
 
@@ -93,7 +90,7 @@ You might be:
 - A passionate strength-training enthusiast who has thought about becoming a coach and is willing to pursue the education and qualifications it takes.
 - A coach who loves building relationships and community more than selling memberships or growing a personal brand.
 
-These are examples, not requirements. We're looking at your skills, maturity, availability, character and how well you connect with our members. Everyone who fits that picture is welcome to apply, whatever your age, gender or family situation. Credential requirements are still being finalized, so if you're newer to coaching, apply anyway and we'll talk about what that path could look like.
+These are examples, not requirements. We're looking at your skills, maturity, availability, character and how well you connect with our members. Everyone who fits that picture is welcome to apply, whatever your age, gender or family situation. If you're new to coaching, please don't hesitate to apply. Coaching is a skill. Having the right personality, drive and ability to lead and read people is harder to teach.
 
 ---
 
@@ -102,7 +99,7 @@ These are examples, not requirements. We're looking at your skills, maturity, av
 ### Part-Time Group Fitness & Strength Coach
 
 - **Where.** Edmonds and Mountlake Terrace.
-- **How much.** 2 to 4 recurring classes a week to start. There are also opportunities to sub for us, and this will likely increase with time as our schedule grows and expands.
+- **Hours.** 2 to 4 recurring classes a week to start. There are also opportunities to sub for us, and this will likely increase with time as our schedule grows and expands.
 - **When.** Our classes run early mornings, mid-mornings, evenings and weekends. Your exact schedule will be worked out with the team based on your availability.
 - **Timeline.** We're hiring now, and we're ready to move when we meet the right person. We'd love to have you trained and comfortable before the summer season, but we won't hire just to fill a spot.
 
