@@ -13,27 +13,19 @@ image: /assets/images/all-ages-group-class-all-seasons-fitness.webp
 ## Getting Started
 {: #getting-started}
 
+<img class="img-responsive asf-img asf-img-small pull-left" src="assets/images/all-ages-group-class-all-seasons-fitness.webp" alt="Class members of various ages working out together" width="800" height="455" loading="lazy">
+
 **I haven't worked out in forever, will this class be okay for me?**
 
 Yes, absolutely. Every class is designed with options for all fitness levels, from brand-new beginners to experienced athletes. You'll always be encouraged to move at your own pace, and this is a crew of people who will meet you right where you are. Every movement can be adjusted for injuries, sore spots, or just an off day.
-
-<img class="img-responsive asf-img asf-img-small pull-left" src="assets/images/all-ages-group-class-all-seasons-fitness.webp" alt="Class members of various ages working out together" width="800" height="455" loading="lazy">
-
-**Am I too old or too young?**
-
-Our community ranges from late 20s to early 70s, with a mix of fitness levels and life stages. Everyone moves at their own pace, and the variety makes class more fun and fulfilling for everyone.
-
-<div class="testimonial">"As I'm aging I'm concerned about strength and balance. I started with one day a week and have recently upped it to two. I've noticed great improvements in strength and flexibility. The best part? I can put on my shoes while standing, something I couldn't do in October." <cite>Ann J.</cite></div>
 
 <img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/dads-working-out-with-kids.webp" alt="Two dads working out with dumbbells at an outdoor class" width="800" height="531" loading="lazy">
 
 **Who are the classes for?**
 
-Adults of all genders, ages and fitness levels. Our members include men and women, parents and non-parents, first-timers and lifelong athletes. If you want to get stronger and be part of a supportive community, you belong here.
+Adults of all genders, ages and fitness levels. Our members range from their late 20s to early 70s, from first-timers to lifelong athletes. Many are parents and plenty aren't. You don't need kids or any experience to show up, get stronger and be part of the community, and nobody is too old to start.
 
-**I'm not a parent, are these classes for me?**
-
-Absolutely! While All Seasons Fitness was built with parents in mind, these classes are for everyone. You don't need to be a parent to show up, get stronger, and be part of the community. And in fact, it's a nice balance to have a good amount of our members kids free too.
+<div class="testimonial">"As I'm aging I'm concerned about strength and balance. I started with one day a week and have recently upped it to two. I've noticed great improvements in strength and flexibility. The best part? I can put on my shoes while standing, something I couldn't do in October." <cite>Ann J.</cite></div>
 
 **Can I join if I'm pregnant or postpartum?**
 
@@ -144,26 +136,10 @@ Yes! After your first class you have special access to a New Member Week, which 
     },
     {
       "@type": "Question",
-      "name": "Am I too old or too young?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Our community ranges from late 20s to early 70s, with a mix of fitness levels and life stages. Everyone moves at their own pace, and the variety makes class more fun and fulfilling for everyone."
-      }
-    },
-    {
-      "@type": "Question",
       "name": "Who are the classes for?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Adults of all genders, ages and fitness levels. Our members include men and women, parents and non-parents, first-timers and lifelong athletes. If you want to get stronger and be part of a supportive community, you belong here."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "I'm not a parent, are these classes for me?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Absolutely! While All Seasons Fitness was built with parents in mind, these classes are for everyone. You don't need to be a parent to show up, get stronger, and be part of the community. And in fact, it's a nice balance to have a good amount of our members kids free too."
+        "text": "Adults of all genders, ages and fitness levels. Our members range from their late 20s to early 70s, from first-timers to lifelong athletes. Many are parents and plenty aren't. You don't need kids or any experience to show up, get stronger and be part of the community, and nobody is too old to start."
       }
     },
     {
