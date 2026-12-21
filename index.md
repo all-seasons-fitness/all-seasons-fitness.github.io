@@ -7,7 +7,7 @@ short_name: home
 html_title: "All Seasons Fitness | Group Strength Classes in Edmonds, WA"
 description: "Small-group strength classes for adults in Edmonds and Mountlake Terrace, WA. Kids welcome at every class. Your first class is free."
 image: /assets/images/social-share-class.jpg
-hero_sub1: "Kids Welcome. All Levels. Every Season."
+hero_sub1: "Stronger for Anything Life Brings."
 hero_sub2: "Your first class is free."
 ---
 
