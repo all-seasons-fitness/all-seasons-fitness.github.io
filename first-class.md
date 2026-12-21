@@ -54,7 +54,7 @@ We also 100% understand and respect the need for a kid free workout if you want 
 
 <img class="img-responsive asf-img asf-img-small pull-left" src="assets/images/indoor-planks-masonic-center.webp" alt="Members holding planks on mats beside dumbbells on the wood floor of the indoor space at the Masonic Center" width="900" height="634" loading="lazy">
 
-Your coach will text you before your first class to check in on your injuries, ask questions and help you with everything you need, including exactly where to find us. We're outdoors in Mountlake Terrace June through September and indoors at the Masonic Center (510 Dayton Street) in Downtown Edmonds the rest of the year. [Get directions to the Masonic Center](https://www.google.com/maps/dir/?api=1&destination=510+Dayton+St+Edmonds+WA+98020).
+Your coach will text you before your first class to check in on your injuries, ask questions and help you with everything you need, including exactly where to find us. Our current location and directions are on the [Schedule page](/schedule.html).
 
 Plan to arrive 10 minutes early so you can settle in, meet your coach, and get set up without rushing.
 
