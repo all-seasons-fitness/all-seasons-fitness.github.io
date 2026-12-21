@@ -47,7 +47,7 @@ Right now ASF has two coaches, Kristina and me. Curious how our workouts are bui
 - **You know everyone's name.** Our classes are small, and you coach the same community week after week. You're not a face in a rotation.
 - **You don't have to write workouts.** We handle the programming, so you can focus on coaching.
 - **It's a real relationship business.** We celebrate our members' wins, notice when they're missing and care how their week is going.
-- **The setting changes with the seasons.** We meet indoors for most of the year and outdoors in the summer. The [schedule](/schedule.html) always shows where we are right now.
+- **The setting changes with the seasons.** Indoors at the Masonic Center in Edmonds during the school year, outdoors in Mountlake Terrace parks in the summer.
 - **Kids are welcome.** It's a family-friendly room, which makes it fun, ever changing and slightly unpredictable as well.
 
 ---
