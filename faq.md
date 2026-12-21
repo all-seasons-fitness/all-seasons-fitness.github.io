@@ -27,9 +27,9 @@ Our community ranges from late 20s to early 70s, with a mix of fitness levels an
 
 <img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/dads-working-out-with-kids.webp" alt="Two dads working out with dumbbells at an outdoor class" width="800" height="531" loading="lazy">
 
-**Is this class only for women?**
+**Who are the classes for?**
 
-Nope! Our classes are designed for all adults, regardless of gender. We welcome everyone who wants to get stronger, move more, and be part of a supportive community.
+Adults of all genders, ages and fitness levels. Our members include men and women, parents and non-parents, first-timers and lifelong athletes. If you want to get stronger and be part of a supportive community, you belong here.
 
 **I'm not a parent, are these classes for me?**
 
@@ -60,7 +60,7 @@ Classes typically have 6 to 15 people, with an average of around 8. It's small e
 
 **Where are classes held?**
 
-Our classes are held indoors at the Masonic Center (510 Dayton Street) in Downtown Edmonds. For the summers (June through September), we move outdoors to Mountlake Terrace.
+Our current class location is listed at the top of the [Schedule page](/schedule.html), and exact directions are included when you book your class.
 
 **What happens if it rains?**
 
@@ -83,7 +83,7 @@ Most kids at class are somewhere between babyhood and about 8 years old, but all
 
 **What do my kids do during class?**
 
-It depends on your kiddo! Some kids will roam around looking for new toys and kids to play with and others will never want to leave your side. For some of you, the goal is just getting out of the house and getting some movement in. Even if it's not perfect. If you're a mom and need to nurse or step aside for a moment that's totally okay too!
+It depends on your kiddo! Some kids will roam around looking for new toys and kids to play with and others will never want to leave your side. For some of you, the goal is just getting out of the house and getting some movement in. Even if it's not perfect. If you need to nurse or step aside for a moment, that's totally okay too!
 
 <img class="img-responsive asf-img asf-img-small pull-right" src="assets/images/mom-working-out-baby-playing-nearby.webp" alt="Baby playing with toys in the foreground while mom works out during class" width="800" height="1004" loading="lazy">
 
@@ -152,10 +152,10 @@ Yes! After your first class you have special access to a New Member Week, which 
     },
     {
       "@type": "Question",
-      "name": "Is this class only for women?",
+      "name": "Who are the classes for?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nope! Our classes are designed for all adults, regardless of gender. We welcome everyone who wants to get stronger, move more, and be part of a supportive community."
+        "text": "Adults of all genders, ages and fitness levels. Our members include men and women, parents and non-parents, first-timers and lifelong athletes. If you want to get stronger and be part of a supportive community, you belong here."
       }
     },
     {
@@ -187,7 +187,7 @@ Yes! After your first class you have special access to a New Member Week, which 
       "name": "Where are classes held?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our classes are held indoors at the Masonic Center (510 Dayton Street) in Downtown Edmonds. For the summers (June through September), we move outdoors to Mountlake Terrace."
+        "text": "Our current class location is listed at the top of the Schedule page, and exact directions are included when you book your class."
       }
     },
     {
@@ -243,7 +243,7 @@ Yes! After your first class you have special access to a New Member Week, which 
       "name": "What do my kids do during class?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends on your kiddo! Some kids will roam around looking for new toys and kids to play with and others will never want to leave your side. For some of you, the goal is just getting out of the house and getting some movement in. Even if it's not perfect. If you're a mom and need to nurse or step aside for a moment that's totally okay too!"
+        "text": "It depends on your kiddo! Some kids will roam around looking for new toys and kids to play with and others will never want to leave your side. For some of you, the goal is just getting out of the house and getting some movement in. Even if it's not perfect. If you need to nurse or step aside for a moment, that's totally okay too!"
       }
     },
     {

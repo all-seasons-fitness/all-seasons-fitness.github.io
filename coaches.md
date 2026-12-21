@@ -20,7 +20,7 @@ Hi! I'm Brittany, proud mama to two girls and a Pacific Northwest transplant fro
 
 My coaching style is direct and supportive. I'll push you to go heavier when you're ready, offer modifications when you need them, and genuinely celebrate your progress. While I've always loved fitness, I think it's important to acknowledge that the fitness industry can be incredibly problematic as well. These classes are not about shrinking yourself, earning food, or punishing the body you walk in with. They're about building strength, feeling capable, and showing up consistently in a place that actually supports you.
 
-If you're late, running on no sleep, or just having an off week, come anyways! It's so important to me that these classes support you however it is that you need to show up. And for our mamas who are currently pregnant or postpartum? We got you here too. This community has meant so much to me and I can't wait for you to experience it too.
+If you're late, running on no sleep, or just having an off week, come anyways! It's so important to me that these classes support you however it is that you need to show up. And if you're pregnant or postpartum? We've got you here too. This community has meant so much to me and I can't wait for you to experience it too.
 
 Thank you for being here!
 
