@@ -29,11 +29,7 @@ Our community ranges from late 20s to early 70s, with a mix of fitness levels an
 
 **Who are the classes for?**
 
-Adults of all genders, ages and fitness levels. Our members include men and women, parents and non-parents, first-timers and lifelong athletes. If you want to get stronger and be part of a supportive community, you belong here.
-
-**I'm not a parent, are these classes for me?**
-
-Absolutely! While All Seasons Fitness was built with parents in mind, these classes are for everyone. You don't need to be a parent to show up, get stronger, and be part of the community. And in fact, it's a nice balance to have a good amount of our members kids free too.
+Adults of all genders and fitness levels, from first-timers to lifelong athletes. Many of our members are parents and plenty aren't. You don't need kids (or any experience) to show up, get stronger and be part of the community.
 
 **Can I join if I'm pregnant or postpartum?**
 
@@ -155,15 +151,7 @@ Yes! After your first class you have special access to a New Member Week, which 
       "name": "Who are the classes for?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Adults of all genders, ages and fitness levels. Our members include men and women, parents and non-parents, first-timers and lifelong athletes. If you want to get stronger and be part of a supportive community, you belong here."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "I'm not a parent, are these classes for me?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Absolutely! While All Seasons Fitness was built with parents in mind, these classes are for everyone. You don't need to be a parent to show up, get stronger, and be part of the community. And in fact, it's a nice balance to have a good amount of our members kids free too."
+        "text": "Adults of all genders and fitness levels, from first-timers to lifelong athletes. Many of our members are parents and plenty aren't. You don't need kids (or any experience) to show up, get stronger and be part of the community."
       }
     },
     {
