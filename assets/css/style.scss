@@ -137,8 +137,21 @@ h1.project-tagline {
     line-height: 1.08;
     color: #ffffff;
     letter-spacing: 0.01em;
-    margin: 0 auto 3rem;
+    margin: 0 auto 2.6rem;
     max-width: 90%;
+}
+
+// One quiet reassurance line under the CTA (no box, no badge)
+.hero-note {
+    font-family: 'Signika', sans-serif;
+    font-weight: 500;
+    font-size: 1.6rem;
+    letter-spacing: 0.02em;
+    line-height: 1.3;
+    color: rgba(255, 255, 255, 0.92);
+    margin: 1.4rem 0 0;
+    position: relative;
+    z-index: 1;
 }
 
 // Hero text content stays above the ridge (z-index: 1 over ridge's z-index: 0)
@@ -1076,7 +1089,7 @@ span.quote {
     .page-header {
         padding: 2.5rem 1.5rem 2rem;
     }
-    .page-home .main-content > p:first-of-type {
+    .page-home .main-content > p:nth-of-type(-n+2) {
         text-align: center;
     }
     div#acuity-schedule-container > div#loading-indicator {
