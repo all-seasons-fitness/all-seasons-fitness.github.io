@@ -1526,3 +1526,8 @@ span.quote {
     order: 1;
   }
 }
+
+// The wrapper must not compound the .main-content div font size
+.main-content div.who-for {
+  font-size: 1em;
+}
