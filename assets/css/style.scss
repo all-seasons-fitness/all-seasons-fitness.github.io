@@ -1509,3 +1509,9 @@ span.quote {
 .main-content .rating-card .rating-text { font-size: 18px; color: var(--muted); }
 .page-reviews .main-content .testimonial { box-shadow: 0 3px 10px rgba(0, 0, 0, 0.09); }
 .page-reviews img.asf-img { box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18); }
+
+// Homepage: keep bullets clear of a photo floated to their left
+.page-home p:has(> img.asf-img.pull-left) + ul {
+  padding-left: 0;
+  list-style-position: inside;
+}
