@@ -17,6 +17,8 @@ Coaches who know your name, prices that won't break the bank, and a community th
 
 ## Who It's For
 
+<div class="who-for" markdown="1">
+
 <img class="img-responsive asf-img asf-img-small pull-right" style="max-width: 240px;" src="assets/images/coach-kristina-coaching-dumbbell-press.webp" alt="Coach Kristina smiling while spotting a member's dumbbell chest press at an indoor class, with kids playing in the background" width="768" height="1024" loading="lazy">
 
 We welcome all genders and all fitness backgrounds. Whether you're:
@@ -27,6 +29,8 @@ We welcome all genders and all fitness backgrounds. Whether you're:
 - Looking for consistent, effective workouts
 
 You'll find coaching that meets you where you are and a community that genuinely cares. Showing up as you are is always enough.
+
+</div>
 
 ## The Workouts
 

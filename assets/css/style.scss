@@ -1515,3 +1515,14 @@ span.quote {
   padding-left: 0;
   list-style-position: inside;
 }
+
+// Homepage phones: show the "Who It's For" photo after its text, away from the top photo
+@media(max-width: 768px) {
+  .page-home .who-for {
+    display: flex;
+    flex-direction: column;
+  }
+  .page-home .who-for > p:has(> img) {
+    order: 1;
+  }
+}
