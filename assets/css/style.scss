@@ -1509,3 +1509,25 @@ span.quote {
 .main-content .rating-card .rating-text { font-size: 18px; color: var(--muted); }
 .page-reviews .main-content .testimonial { box-shadow: 0 3px 10px rgba(0, 0, 0, 0.09); }
 .page-reviews img.asf-img { box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18); }
+
+// Homepage: keep bullets clear of a photo floated to their left
+.page-home p:has(> img.asf-img.pull-left) + ul {
+  padding-left: 0;
+  list-style-position: inside;
+}
+
+// Homepage phones: show the "Who It's For" photo after its text, away from the top photo
+@media(max-width: 768px) {
+  .page-home .who-for {
+    display: flex;
+    flex-direction: column;
+  }
+  .page-home .who-for > p:has(> img) {
+    order: 1;
+  }
+}
+
+// The wrapper must not compound the .main-content div font size
+.main-content div.who-for {
+  font-size: 1em;
+}

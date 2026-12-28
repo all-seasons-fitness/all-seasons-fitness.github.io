@@ -17,6 +17,8 @@ Coaches who know your name, prices that won't break the bank, and a community th
 
 ## Who It's For
 
+<div class="who-for" markdown="1">
+
 <img class="img-responsive asf-img asf-img-small pull-right" style="max-width: 240px;" src="assets/images/coach-kristina-coaching-dumbbell-press.webp" alt="Coach Kristina smiling while spotting a member's dumbbell chest press at an indoor class, with kids playing in the background" width="768" height="1024" loading="lazy">
 
 We welcome all genders and all fitness backgrounds. Whether you're:
@@ -28,13 +30,15 @@ We welcome all genders and all fitness backgrounds. Whether you're:
 
 You'll find coaching that meets you where you are and a community that genuinely cares. Showing up as you are is always enough.
 
-## The Workouts
+</div>
 
-<img class="img-responsive asf-img asf-img-small pull-left" style="max-width: 300px;" src="assets/images/outdoor-strength-class-dumbbells.webp" alt="Coach Brittany demonstrates the hinge position while coaching a member through dumbbell rows at an outdoor class" width="1000" height="750" loading="lazy">
+## The Workouts
 
 **Programmed for the year. Each workout has its purpose.**
 
 Every ASF session comes from a full-year training plan, and we're looking at more than just a random leg day and arm day. We train strength, power, agility, balance, mobility, single-leg work, rotation, everything a body needs to do. It's programmed on purpose across every plane you move in, and sequenced so it builds week to week. Movements never repeat two classes in a row, and every month is stress-tested before it hits the floor.
+
+<img class="img-responsive asf-img asf-img-small pull-left" style="max-width: 300px;" src="assets/images/coach-brittany-coaching-plank-indoor.webp" alt="Coach Brittany steadying a member's hips as she moves a dumbbell in a plank at an indoor class" width="1000" height="750" loading="lazy">
 
 - **Heavy when it should be.** The program is balanced against real attendance patterns, so your hardest sessions land when you're fresh enough to gain something from them. You'll work every class. You'll never dread the next one.
 - **One hour, zero filler.** A warm-up built for that day's lifts, 32–40 minutes of real work, and a cool-down that targets exactly what you loaded. In and out in 60.
